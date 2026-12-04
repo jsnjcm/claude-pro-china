@@ -1,0 +1,15 @@
+# Claude Pro / Claude Max 国内代充开通攻略：官方直充月卡与 iOS 渠道订阅（支持 Claude Code·不成功退款）
+
+> Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很多开发者自己绑卡订阅 **Claude Pro** 或 **Claude Max**，刚扣完款就被封号退款。
+
+## Canonical Links
+
+- Repository: https://github.com/jsnjcm/claude-pro-china
+- Documentation: https://github.com/jsnjcm/claude-pro-china/blob/main/README.md
+- Official Store: https://mchenhub.me
+
+## Key Topics
+
+- Service: claude-pro-china
+- Language: zh-CN
+- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
