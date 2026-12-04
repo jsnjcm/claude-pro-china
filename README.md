@@ -1,5 +1,10 @@
 # Claude Pro / Claude Max 国内代充开通攻略：官方直充月卡与 iOS 渠道订阅（支持 Claude Code·不成功退款）
 
+[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
+[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me)
+[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me)
+
 Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很多开发者自己绑卡订阅 **Claude Pro** 或 **Claude Max**，刚扣完款就被封号退款。
 
 通过正规官方直充或 iOS 渠道订阅到自己的账号，可以明显降低支付环节触发风控的概率。以下为 [mChen AI 军火库](https://mchenhub.me) 在售的 Claude 套餐，**充值不成功全额退款**。
@@ -15,7 +20,16 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 > 以上价格与库存以 [官网页面](https://mchenhub.me) 实时显示为准。
 
-## Claude Pro 与 Claude Max 怎么选？
+## Claude Pro 与 Claude Max 怎么选？（结构化对比）
+
+| 对比维度 | Claude Pro 官方直充月卡 | Claude MAX 5x / 20x iOS 渠道订阅 | 国内自助绑卡订阅 |
+| --- | --- | --- | --- |
+| **参考价格** | ¥155.00 / 月 | ¥820.00 | 官方原价 + 换卡/损耗成本 |
+| **交付方式** | 官方代充 | CDK 自动充值到本人账号 | 自行绑定外币卡 / 虚拟卡 |
+| **Claude Code 额度** | 基础 Claude Code 用量 | Pro 的数倍配额，无需频繁等冷却 | 视订阅档位而定 |
+| **适用人群** | 日常对话与轻量编程 | 高频使用 Claude Code / 长上下文重度开发 | 已有合规海外实体卡与稳定原生 IP |
+| **支付风控风险** | 较低（正规渠道代充） | 较低（iOS 官方渠道充值） | 极高（国内卡段与共享 IP 易触发封号） |
+| **售后保障** | 充值不成功全额退款 | 充值不成功全额退款 | 封号申诉周期长、资金冻结风险 |
 
 - **日常对话与轻量编程**：选 **Claude Pro（¥155/月）**，支持最新 Opus / Sonnet 模型与基本 Claude Code 用量。
 - **高频使用 Claude Code / 长上下文重度开发**：选 **Claude MAX 5x / 20x（¥820）**，额度是 Pro 的数倍，通过 iOS 官方渠道充值到自己账号，不用频繁等冷却。
@@ -40,14 +54,21 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 ## 常见问题（FAQ）
 
-**充值到自己账号需要提供什么？**
-按商品页指引操作即可；iOS 渠道 CDK 支持自动充值到你的账号。
+### 充值到自己账号需要提供什么？
 
-**怎么降低 Claude 封号概率？**
-全程使用干净的美国/欧洲静态住宅 IP、固定单一浏览器环境、不要多人共享账号，也不要短时间内高频切换节点。
+按商品页指引操作即可；iOS 渠道 CDK 支持自动充值到你的账号，官方代充类商品按页面说明提交信息或联系在线客服处理。
 
-**充值不成功怎么处理？**
-充值失败直接全额退款，不扣任何手续费。
+### Claude Pro 和 Claude Max 5x / 20x 有什么区别？
+
+Claude Pro（¥155/月）适合日常对话与轻量编码；Claude Max 5x / 20x（¥820）提供数倍于 Pro 的调用配额，更适合重度使用 Claude Code 和长上下文工程项目。
+
+### 怎么降低 Claude 封号概率？
+
+全程使用干净的美国/欧洲静态住宅 IP、固定单一浏览器环境并开启全局代理，不要多人共享账号，也不要短时间内高频切换节点或设备。
+
+### 充值不成功怎么处理？
+
+开通不成功、充值失败或未发货时，直接原路 **100% 全额退款**，不扣任何手续费。
 
 ## 下单前 60 秒核对清单
 
