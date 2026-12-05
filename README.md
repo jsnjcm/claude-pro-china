@@ -9,16 +9,16 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 通过正规官方直充或 iOS 渠道订阅到自己的账号，可以明显降低支付环节触发风控的概率。以下为 [mChen AI 军火库](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 在售的 Claude 套餐，**充值不成功全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me/?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Claude Pro 官方直充月卡 | ¥155.00 | 官方代充 | 风控变低，下单前请看清商品介绍 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
-| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥820.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
+| Claude Pro 官方直充月卡 | ¥155.00 | 官方代充 | 风控变低，下单前请看清商品介绍 | [查看并购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
+| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥820.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看并购买 Claude MAX 5x / 20x iOS 渠道官方订阅](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
 
-> 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 实时显示为准。
+> 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 实时显示为准。
 
 ## Claude Pro 与 Claude Max 怎么选？（结构化对比）
 
@@ -38,7 +38,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
-- 自动发货商品下单后可在网站顶部 [订单查询](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 自动发货商品下单后可在网站顶部 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
 - 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
