@@ -9,7 +9,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 通过正规官方直充或 iOS 渠道订阅到自己的账号，可以明显降低支付环节触发风控的概率。以下为 [mChen AI 军火库](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 在售的 Claude 套餐，**充值不成功全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **官方商城：[https://mchenhub.me/?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 
