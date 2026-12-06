@@ -1,5 +1,7 @@
 # Claude Pro / Claude Max 国内代充开通攻略：官方直充月卡与 iOS 渠道订阅（支持 Claude Code·不成功退款）
 
+**本仓库是 Anthropic Claude Pro 与 Claude Max（5x / 20x）国内订阅开通指南**，汇总 Claude Pro 官方直充月卡（¥155/月）与 Claude Max 5x / 20x iOS 渠道 CDK 自动充值（¥820）的套餐对比、Claude Code 配额差异、防封号环境配置与开通不成功全额退款规则。
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
