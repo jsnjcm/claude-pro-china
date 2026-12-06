@@ -98,6 +98,14 @@ Claude Pro（¥155/月）适合日常对话与轻量编码；Claude Max 5x / 20x
 
 开通不成功、充值失败或未发货时，直接原路 **100% 全额退款**，不扣任何手续费。
 
+### 提示 "Claude is not available in your country" 怎么解决？
+
+Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claude is not available in your country"` 提示时需先切换干净的美区或欧区静态住宅 IP 并开启全局代理。确认 `cdn-cgi/trace` 返回的 `loc` 为支持地区后，清空浏览器缓存再登录或使用 **Claude Pro 官方直充（¥155.00）**。
+
+### 报错 "Your organization has been disabled" 或绑卡被封怎么办？
+
+使用被标记的虚拟卡或共享机场 IP 自行升级 Claude Pro 时，极易触发 `"Your organization has been disabled"` 封号。建议选择 **Claude Pro 官方直充月卡（¥155.00）** 或 **Claude MAX 5x/20x iOS 渠道 CDK 充值（¥820.00）**，通过正规渠道直充本人账号并保持单一静态节点，充值不成功全额退款。
+
 ## 下单前 60 秒核对清单
 
 - **网络环境**：是否已有稳定干净的代理节点？没有的话建议先准备好网络环境再下单。
