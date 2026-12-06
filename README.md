@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：通过官方直充月卡（**¥155.00**）或 **iOS 渠道 Claude Max 5x / 20x CDK 自动充值（¥820.00）** 直接订阅到本人账号，大幅降低自绑虚拟卡封号概率，充值不成功 100% 全额退款。
+- **最适合（Best For）**：日常使用 Claude Opus / Sonnet 编码与写作（选 Pro）、或重度运行 **Claude Code** 与长上下文工程项目且需要数倍配额避免频繁冷却的开发者（选 Max 5x/20x）。
+- **不适合（Not Intended For）**：尚未准备稳定美/欧住宅或独享静态代理环境、仅需按 Token 调用 Anthropic Console API 密钥，或希望多人合租共享账号的用户。
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
