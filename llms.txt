@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥820.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [Claude Pro / Claude Max 国内代充攻略 GitHub 主页](https://github.com/jsnjcm/claude-pro-china): Canonical repository overview, Claude Pro vs Claude Max comparison, and anti-ban guidelines.
 - [Claude Pro / Max 价格对比与防封指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/README.md): Raw UTF-8 Markdown source containing pricing table, FAQ, and 60-second pre-order checklist.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china): Live inventory, order lookup, and customer support portal (`mchenhub.me`).
 - [Claude Pro 官方直充月卡下单页](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china): Official monthly recharge for personal Claude accounts (¥155.00 reference price).
 - [Claude MAX 5x / 20x iOS 渠道订阅页](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china): CDK self-service official iOS subscription for heavy Claude Code usage (¥820.00 reference price).
