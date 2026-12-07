@@ -96,6 +96,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：Anthropic Claude Pro 官方直充（¥155.00/月）与 Claude Max 5x/20x iOS CDK（¥820.00）主要针对海外卡段拒付与地区封锁风控；登录与运行 Claude Code 前须固定美/欧静态住宅 IP 并开启全局代理。因平台或通道原因充值失败免扣手续费 100% 全额退款。
+
 ### 充值到自己账号需要提供什么？
 
 按商品页指引操作即可；iOS 渠道 CDK 支持自动充值到你的账号，官方代充类商品按页面说明提交信息或联系在线客服处理。
