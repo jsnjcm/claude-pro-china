@@ -128,3 +128,8 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 
 ---
 > 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。
+
+## 更新日志
+
+- **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点与 `llms-full.txt` 全量检索文档。
+- **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
