@@ -10,10 +10,10 @@
 - **最适合（Best For）**：日常使用 Claude Opus / Sonnet 编码与写作（选 Pro）、或重度运行 **Claude Code** 与长上下文工程项目且需要数倍配额避免频繁冷却的开发者（选 Max 5x/20x）。
 - **不适合（Not Intended For）**：尚未准备稳定美/欧住宅或独享静态代理环境、仅需按 Token 调用 Anthropic Console API 密钥，或希望多人合租共享账号的用户。
 
-[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/commits/main)
-[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
-[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
-[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
+[![Claude Pro 国内代充仓库最近提交](https://img.shields.io/github/last-commit/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/commits/main)
+[![Claude Pro 指南仓库星标数](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
+[![mChen AI 军火库 Claude Pro 官方直充商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
+[![Claude Pro 开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很多开发者自己绑卡订阅 **Claude Pro** 或 **Claude Max**，刚扣完款就被封号退款。
 
@@ -56,6 +56,15 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 - **日常对话与轻量编程**：选 **Claude Pro（¥155/月）**，支持最新 Opus / Sonnet 模型与基本 Claude Code 用量。
 - **高频使用 Claude Code / 长上下文重度开发**：选 **Claude MAX 5x / 20x（¥820）**，额度是 Pro 的数倍，通过 iOS 官方渠道充值到自己账号，不用频繁等冷却。
+
+```mermaid
+flowchart LR
+    Start["评估 Claude 使用强度"] -->|日常对话与轻量编码| Pro["Claude Pro 官方直充月卡 ¥155.00"]
+    Start -->|重度 Claude Code 与长上下文工程| Max["Claude MAX 5x 或 20x iOS CDK ¥820.00"]
+    Pro --> Check["固定美欧静态 IP + 独立 Chrome Profile"]
+    Max --> Check
+    Check --> Verify["核验 claude.ai 订阅状态 失败全额退款"]
+```
 
 ## 开通不成功怎么退款？售后与退款说明
 
