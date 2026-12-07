@@ -143,7 +143,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
-- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
 - [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
 - [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 
@@ -152,5 +152,6 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 
 ## 更新日志
 
+- **2026-12-08**：同步相关推荐中 `gemini-3month-trial` 价格描述为 ¥22.90，消除跨仓库价格漂移。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。

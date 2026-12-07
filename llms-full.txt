@@ -138,7 +138,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
-- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
 - [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
 - [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 
