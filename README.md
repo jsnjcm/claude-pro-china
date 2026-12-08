@@ -1,6 +1,6 @@
 # Claude Pro / Max 国内代充攻略：官方直充与 iOS 订阅（支持 Claude Code）
 
-**本仓库是 Anthropic Claude Pro 与 Claude Max（5x / 20x）国内订阅开通指南**，汇总 Claude Pro 官方直充月卡（¥155/月）与 Claude Max 5x / 20x iOS 渠道 CDK 自动充值（¥820）的套餐对比、Claude Code 配额差异、防封号环境配置与开通不成功全额退款规则。
+国内自绑外币卡订阅 **Claude Pro** 或 **Claude Max（5x / 20x）** 常在扣款后秒封号。通过 **官方直充月卡（¥155.00）** 与 **iOS 渠道 CDK 自动充值（¥820.00）** 直接订阅至本人账号，显著降低风控并满足重度 **Claude Code** 配额需求，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-06
 

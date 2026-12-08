@@ -1,6 +1,6 @@
 # Claude Pro / Max 国内代充攻略：官方直充与 iOS 订阅（支持 Claude Code）
 
-> Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很多开发者自己绑卡订阅 Claude Pro 或 Claude Max，刚扣完款就被封号退款。本仓库整理 mChen AI 军火库提供的官方直充与 iOS 渠道订阅方案、套餐对比、防风控清单与 FAQ，支持开通不成功全额退款。
+> 国内自绑外币卡订阅 Claude Pro 或 Claude Max（5x / 20x）常在扣款后秒封号。通过官方直充月卡（¥155.00）与 iOS 渠道 CDK 自动充值（¥820.00）直接订阅至本人账号，显著降低风控并满足重度 Claude Code 配额需求，开通不成功全额退款。
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/claude-pro-china
@@ -11,7 +11,7 @@
 
 ---
 
-**本仓库是 Anthropic Claude Pro 与 Claude Max（5x / 20x）国内订阅开通指南**，汇总 Claude Pro 官方直充月卡（¥155/月）与 Claude Max 5x / 20x iOS 渠道 CDK 自动充值（¥820）的套餐对比、Claude Code 配额差异、防封号环境配置与开通不成功全额退款规则。
+国内自绑外币卡订阅 **Claude Pro** 或 **Claude Max（5x / 20x）** 常在扣款后秒封号。通过 **官方直充月卡（¥155.00）** 与 **iOS 渠道 CDK 自动充值（¥820.00）** 直接订阅至本人账号，显著降低风控并满足重度 **Claude Code** 配额需求，开通不成功全额退款。
 
 ## 30 秒速览（TL;DR）与适用边界
 
