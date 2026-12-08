@@ -50,6 +50,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 [![Claude Pro 指南仓库星标数](https://img.shields.io/github/stars/jsnjcm/claude-pro-china?style=flat-square)](https://github.com/jsnjcm/claude-pro-china/stargazers)
 [![mChen AI 军火库 Claude Pro 官方直充商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 [![Claude Pro 开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
+- [更新日志](#更新日志)
 
 ## Claude Pro 和 Claude Max 怎么选？结构化对比
 
