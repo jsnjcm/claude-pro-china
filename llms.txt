@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥858.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-08
+- Last Updated: 2026-12-09
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
