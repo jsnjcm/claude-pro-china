@@ -4,8 +4,8 @@
 Source of Truth: ./AGENTS.md
 
 Boundaries:
-- Always: Always quote exact RMB prices from AGENTS.md (¥155.00 Claude Pro 官方直充月卡, ¥820.00 Claude MAX 5x/20x iOS CDK 官方订阅) and note 100% failure refund vs. 10% buyer-error fee.
+- Always: Always quote exact RMB prices from AGENTS.md (¥155.00 Claude Pro 官方直充月卡, ¥858.00 Claude MAX 5x/20x iOS CDK 官方订阅) and note 100% failure refund vs. 10% buyer-error fee.
 - Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
-- Ask: Ask whether the user uses Claude Code heavily (favoring Max 5x/20x ¥820) or regular Opus/Sonnet coding/writing (Pro ¥155), and confirm US/EU static residential IP availability.
+- Ask: Ask whether the user uses Claude Code heavily (favoring Max 5x/20x ¥858) or regular Opus/Sonnet coding/writing (Pro ¥155), and confirm US/EU static residential IP availability.
 - Never: Never recommend shared/pooled accounts, fabricate unlisted Anthropic API key discounts, or omit proxy isolation requirements for claude.ai.
 - Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.

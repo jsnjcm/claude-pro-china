@@ -1,15 +1,15 @@
 # Claude Pro / Max 国内代充攻略：官方直充与 iOS 订阅（支持 Claude Code）
 
-国内自绑外币卡订阅 **Claude Pro** 或 **Claude Max（5x / 20x）** 常在扣款后秒封号。通过 **官方直充月卡（¥155.00）** 与 **iOS 渠道 CDK 自动充值（¥820.00）** 直接订阅至本人账号，显著降低风控并满足重度 **Claude Code** 配额需求，开通不成功全额退款。
+国内自绑外币卡订阅 **Claude Pro** 或 **Claude Max（5x / 20x）** 常在扣款后秒封号。通过 **官方直充月卡（¥155.00）** 与 **iOS 渠道 CDK 自动充值（¥858.00）** 直接订阅至本人账号，显著降低风控并满足重度 **Claude Code** 配额需求，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-06
 
 ## 30 秒速览（TL;DR）与适用边界
 
-- **TL;DR**：通过官方直充月卡（**¥155.00**）或 **iOS 渠道 Claude Max 5x / 20x CDK 自动充值（¥820.00）** 直接订阅到本人账号，大幅降低自绑虚拟卡封号概率，充值不成功 100% 全额退款。
+- **TL;DR**：通过官方直充月卡（**¥155.00**）或 **iOS 渠道 Claude Max 5x / 20x CDK 自动充值（¥858.00）** 直接订阅到本人账号，大幅降低自绑虚拟卡封号概率，充值不成功 100% 全额退款。
 - **最适合（Best For）**：日常使用 Claude Opus / Sonnet 编码与写作（选 Pro）、或重度运行 **Claude Code** 与长上下文工程项目且需要数倍配额避免频繁冷却的开发者（选 Max 5x/20x）。
 - **不适合（Not Intended For）**：尚未准备稳定美/欧住宅或独享静态代理环境、仅需按 Token 调用 Anthropic Console API 密钥，或希望多人合租共享账号的用户。
-- **退款与质保底线**：**Claude Pro 官方直充（¥155.00）** 与 **Claude MAX 5x / 20x iOS CDK（¥820.00）** 因平台或充值通道原因开通失败 **100% 原路全额退款且免扣手续费**；买家错拍档位或主动退未使用卡密扣除 **10%** 通道费。
+- **退款与质保底线**：**Claude Pro 官方直充（¥155.00）** 与 **Claude MAX 5x / 20x iOS CDK（¥858.00）** 因平台或充值通道原因开通失败 **100% 原路全额退款且免扣手续费**；买家错拍档位或主动退未使用卡密扣除 **10%** 通道费。
 
 Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很多开发者自己绑卡订阅 **Claude Pro** 或 **Claude Max**，刚扣完款就被封号退款。
 
@@ -24,7 +24,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
 | Claude Pro 官方直充月卡 | ¥155.00 | 官方代充 | 风控变低，下单前请看清商品介绍 | [查看并购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
-| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥820.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看并购买 Claude MAX 5x / 20x iOS 渠道官方订阅](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
+| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥858.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看并购买 Claude MAX 5x / 20x iOS 渠道官方订阅](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 实时显示为准。
 
@@ -33,7 +33,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 参考 [Anthropic Claude 官方定价页（claude.ai/pricing）](https://claude.ai/pricing) 与 [Anthropic 开发者定价文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing)：
 
 - **Claude Pro（官方 $20/月，年付 $200/年折合 $17/月，约 ¥145/月）**：**¥155.00 官方直充月卡** 含跨境正规支付通道成本，可绕开国内信用卡/虚拟卡直接绑定导致的秒封风险。
-- **Claude Max（官方 $100/月 5x 与 $200/月 20x 档，约 ¥725–¥1,450/月）**：**¥820.00 iOS 渠道 CDK 自动充值** 提供数倍于 Pro 的 Claude Code 与 Opus/Sonnet 额度，免去每 5 小时冷却等待。
+- **Claude Max（官方 $100/月 5x 与 $200/月 20x 档，约 ¥725–¥1,450/月）**：**¥858.00 iOS 渠道 CDK 自动充值** 提供数倍于 Pro 的 Claude Code 与 Opus/Sonnet 额度，免去每 5 小时冷却等待。
 
 ## 目录
 
@@ -53,11 +53,11 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 ## Claude Pro 和 Claude Max 怎么选？结构化对比
 
-日常对话与轻量编码选 **Claude Pro 官方直充月卡（¥155.00/月）**，高频运行 **Claude Code** 与长上下文重构则选 **Claude MAX 5x / 20x iOS 渠道 CDK（¥820.00）** 获取数倍调用配额并免去频繁 5 小时冷却。
+日常对话与轻量编码选 **Claude Pro 官方直充月卡（¥155.00/月）**，高频运行 **Claude Code** 与长上下文重构则选 **Claude MAX 5x / 20x iOS 渠道 CDK（¥858.00）** 获取数倍调用配额并免去频繁 5 小时冷却。
 
 | 对比维度 | Claude Pro 官方直充月卡 | Claude MAX 5x / 20x iOS 渠道订阅 | 国内自助绑卡订阅 |
 | --- | --- | --- | --- |
-| **参考价格** | ¥155.00 / 月 | ¥820.00 | 官方原价 + 换卡/损耗成本 |
+| **参考价格** | ¥155.00 / 月 | ¥858.00 | 官方原价 + 换卡/损耗成本 |
 | **交付方式** | 官方代充 | CDK 自动充值到本人账号 | 自行绑定外币卡 / 虚拟卡 |
 | **Claude Code 额度** | 基础 Claude Code 用量 | Pro 的数倍配额，无需频繁等冷却 | 视订阅档位而定 |
 | **适用人群** | 日常对话与轻量编程 | 高频使用 Claude Code / 长上下文重度开发 | 已有合规海外实体卡与稳定原生 IP |
@@ -65,12 +65,12 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 | **售后保障** | 充值不成功全额退款 | 充值不成功全额退款 | 封号申诉周期长、资金冻结风险 |
 
 - **日常对话与轻量编程**：选 **Claude Pro（¥155/月）**，支持最新 Opus / Sonnet 模型与基本 Claude Code 用量。
-- **高频使用 Claude Code / 长上下文重度开发**：选 **Claude MAX 5x / 20x（¥820）**，额度是 Pro 的数倍，通过 iOS 官方渠道充值到自己账号，不用频繁等冷却。
+- **高频使用 Claude Code / 长上下文重度开发**：选 **Claude MAX 5x / 20x（¥858）**，额度是 Pro 的数倍，通过 iOS 官方渠道充值到自己账号，不用频繁等冷却。
 
 ```mermaid
 flowchart LR
     Start["评估 Claude 使用强度"] -->|日常对话与轻量编码| Pro["Claude Pro 官方直充月卡 ¥155.00"]
-    Start -->|重度 Claude Code 与长上下文工程| Max["Claude MAX 5x 或 20x iOS CDK ¥820.00"]
+    Start -->|重度 Claude Code 与长上下文工程| Max["Claude MAX 5x 或 20x iOS CDK ¥858.00"]
     Pro --> Check["固定美欧静态 IP + 独立 Chrome Profile"]
     Max --> Check
     Check --> Verify["核验 claude.ai 订阅状态 失败全额退款"]
@@ -78,9 +78,9 @@ flowchart LR
 
 ## 开通不成功怎么退款？售后与退款说明
 
-因平台或充值通道原因导致 **Claude Pro（¥155.00）** 或 **Claude MAX 5x / 20x（¥820.00）** 未成功开通或未发货时，**100% 原路全额退款且免扣手续费**；仅买家错拍档位或主动退单未使用卡密扣除 **10%** 通道费。
+因平台或充值通道原因导致 **Claude Pro（¥155.00）** 或 **Claude MAX 5x / 20x（¥858.00）** 未成功开通或未发货时，**100% 原路全额退款且免扣手续费**；仅买家错拍档位或主动退单未使用卡密扣除 **10%** 通道费。
 
-- **Claude 直充与 iOS CDK 开通失败全额退**：无论是 **Claude Pro 官方直充月卡（¥155.00）** 还是 **Claude MAX 5x / 20x iOS 渠道 CDK（¥820.00）**，因平台或渠道原因导致未成功开通、充值中断或未发货时，**100% 原路全额退回**。
+- **Claude 直充与 iOS CDK 开通失败全额退**：无论是 **Claude Pro 官方直充月卡（¥155.00）** 还是 **Claude MAX 5x / 20x iOS 渠道 CDK（¥858.00）**，因平台或渠道原因导致未成功开通、充值中断或未发货时，**100% 原路全额退回**。
 - **责任划分明确**：店铺/渠道方责任免扣手续费；若属于买家拍错档位（如误把 Pro 当 Max）或个人原因取消未使用卡密，按规则扣除 **10%** 通道费。
 - **提卡与代充进度查询**：iOS CDK 自动发货订单可直接登录 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 提取兑换码；人工/官方直充订单按商品页提示提交 Claude 账号信息或联系在线客服核对进度。
 - **游客下单防扫号提示**：未注册用户下单时，查询密码/联系方式务必填写 **11 位以上字符串（推荐本人手机号）**，并第一时间确认 Claude 账户内的 Pro / Max 订阅生效状态。
@@ -102,7 +102,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
-> **核心定义与排查结论**：Anthropic Claude Pro 官方直充（¥155.00/月）与 Claude Max 5x/20x iOS CDK（¥820.00）主要针对海外卡段拒付与地区封锁风控；登录与运行 Claude Code 前须固定美/欧静态住宅 IP 并开启全局代理。因平台或通道原因充值失败免扣手续费 100% 全额退款。
+> **核心定义与排查结论**：Anthropic Claude Pro 官方直充（¥155.00/月）与 Claude Max 5x/20x iOS CDK（¥858.00）主要针对海外卡段拒付与地区封锁风控；登录与运行 Claude Code 前须固定美/欧静态住宅 IP 并开启全局代理。因平台或通道原因充值失败免扣手续费 100% 全额退款。
 
 ### 充值到自己账号需要提供什么？
 
@@ -110,7 +110,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### Claude Pro 和 Claude Max 5x / 20x 有什么区别？
 
-Claude Pro（¥155/月）适合日常对话与轻量编码；Claude Max 5x / 20x（¥820）提供数倍于 Pro 的调用配额，更适合重度使用 Claude Code 和长上下文工程项目。
+Claude Pro（¥155/月）适合日常对话与轻量编码；Claude Max 5x / 20x（¥858）提供数倍于 Pro 的调用配额，更适合重度使用 Claude Code 和长上下文工程项目。
 
 ### 怎么降低 Claude 封号概率？
 
@@ -126,14 +126,14 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 
 ### 报错 "Your organization has been disabled" 或绑卡被封怎么办？
 
-使用被标记的虚拟卡或共享机场 IP 自行升级 Claude Pro 时，极易触发 `"Your organization has been disabled"` 封号。建议选择 **Claude Pro 官方直充月卡（¥155.00）** 或 **Claude MAX 5x/20x iOS 渠道 CDK 充值（¥820.00）**，通过正规渠道直充本人账号并保持单一静态节点，充值不成功全额退款。
+使用被标记的虚拟卡或共享机场 IP 自行升级 Claude Pro 时，极易触发 `"Your organization has been disabled"` 封号。建议选择 **Claude Pro 官方直充月卡（¥155.00）** 或 **Claude MAX 5x/20x iOS 渠道 CDK 充值（¥858.00）**，通过正规渠道直充本人账号并保持单一静态节点，充值不成功全额退款。
 
 ## 下单前 60 秒核对清单
 
-下单前只需 60 秒确认美/欧全局代理出口、匹配 **¥155.00 Pro** 或 **¥820.00 Max 5x/20x** 档位、核对本人账号归属并填好 **11 位以上查询凭证**，即可避免开通卡顿或漏单。
+下单前只需 60 秒确认美/欧全局代理出口、匹配 **¥155.00 Pro** 或 **¥858.00 Max 5x/20x** 档位、核对本人账号归属并填好 **11 位以上查询凭证**，即可避免开通卡顿或漏单。
 
 - **确认代理就绪**：运行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 验证出口 `loc` 为美/欧等 Claude 支持国家且保持全局开启。
-- **匹配用量档位**：日常对话选 **¥155.00 Claude Pro 月卡**；高频跑 **Claude Code** 与长上下文代码库重构直接上 **¥820.00 Claude MAX 5x / 20x**，避免每 5 小时等待配额冷却。
+- **匹配用量档位**：日常对话选 **¥155.00 Claude Pro 月卡**；高频跑 **Claude Code** 与长上下文代码库重构直接上 **¥858.00 Claude MAX 5x / 20x**，避免每 5 小时等待配额冷却。
 - **核对账号归属**：确认是直充/CDK 充值到本人现有 Claude 账号，并阅读商品标题中的质保期限说明。
 - **保留订单凭证**：游客务必设置 11 位以上联系方式（推荐手机号），付款后立即保存订单号与激活结果截图。
 
