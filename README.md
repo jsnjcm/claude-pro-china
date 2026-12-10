@@ -101,6 +101,8 @@ Anthropic 风控对支付卡段与登录网络环境的关联度要求极高，�
 4. **避免短时间跨设备密集登录**：日常固定在主力开发机与常用移动端登录，不要频繁更换设备指纹或同时多人共享同一 Claude Pro / Max 席位。
 5. **激活后立即自检权益**：完成直充或 iOS CDK 兑换后，立即进入 `claude.ai/settings/billing` 核对当前订阅档位与重置周期，发现异常第一时间联系客服留证。
 
+**终端代理出口自检**：在登录 **Claude Web** 或启动 **Claude Code CLI** 前，运行下方 `curl` 命令可验证终端实际出口 IP、国家代码与 WARP 状态；预期输出需固定为美区或欧区（例如 `loc=US`、`loc=GB`，严禁出现 `loc=HK` 或 `loc=CN`）且 `warp=off`，防止流量漏出触发风控。
+
 ```bash
 # 登录 Claude Web 或运行 Claude Code CLI 前，确认当前全局代理出口 IP 与地区固定
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
@@ -179,6 +181,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
