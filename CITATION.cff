@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Claude Pro / Max 国内代充攻略：官方直充与 iOS 订阅（支持 Claude Code）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/claude-pro-china"
+repository-code: "https://github.com/jsnjcm/claude-pro-china"
+keywords:
+  - "claude"
+  - "pro"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"

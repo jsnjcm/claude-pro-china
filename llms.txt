@@ -19,6 +19,8 @@
 
 ## Optional
 
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
+
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
 - [Claude Pro / Max 5x 20x 全系购买指南](https://github.com/jsnjcm/claude-pro-max-china): Sibling repository focused on Claude Pro and Max 5x / 20x selection scenarios.
