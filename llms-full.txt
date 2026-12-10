@@ -8,6 +8,7 @@
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
 - Last Updated: 2026-12-10
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
+- Agent & Portal Loop: [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 ---
 

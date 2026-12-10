@@ -3,6 +3,7 @@
 国内自绑外币卡订阅 **Claude Pro** 或 **Claude Max（5x / 20x）** 常在扣款后秒封号。通过 **官方直充月卡（¥155.00）** 与 **iOS 渠道 CDK 自动充值（¥858.00）** 直接订阅至本人账号，显著降低风控并满足重度 **Claude Code** 配额需求，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
