@@ -55,6 +55,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 - [Claude Pro 和 Claude Max 怎么选？结构化对比](#claude-pro-和-claude-max-怎么选结构化对比)
 - [开通不成功怎么退款？售后与退款说明](#开通不成功怎么退款售后与退款说明)
 - [Claude 账号怎么防封号？到手后的防风控避坑清单](#claude-账号怎么防封号到手后的防风控避坑清单)
+- [Claude Pro / Max 支持哪些客户端与网络环境？兼容矩阵](#claude-pro--max-支持哪些客户端与网络环境兼容矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [下单前 60 秒核对清单](#下单前-60-秒核对清单)
 - [相关推荐](#相关推荐)
@@ -108,6 +109,16 @@ Anthropic 风控对支付卡段与登录网络环境的关联度要求极高，�
 # 登录 Claude Web 或运行 Claude Code CLI 前，确认当前全局代理出口 IP 与地区固定
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
+
+<a id="compatibility"></a>
+## Claude Pro / Max 支持哪些客户端与网络环境？兼容矩阵
+
+Anthropic 对香港 IP、机房节点与国内卡段风控极严；下表汇总 **Claude Pro（¥155.00）** 与 **Claude MAX 5x / 20x（¥858.00）** 支持的客户端与前置网络要求：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Claude Pro 官方直充月卡（¥155.00） | Claude Web（claude.ai）、iOS / Android 客户端、轻量 Claude Code CLI | 美/欧独享静态住宅 IP（全局代理覆盖 `claude.ai` 与 `api.anthropic.com`） | 充入本人已有账号并保留历史上下文；建议配独立 Chrome Profile |
+| Claude MAX 5x / 20x iOS 渠道 CDK（¥858.00） | Claude Code CLI 工程开发、长上下文重构、Claude Web / iOS 端 | 全程固定单一美/欧住宅出口（严禁香港节点与跨区频繁跳转） | 数倍于 Pro 的 Opus / Sonnet 与 Claude Code 配额，免频繁 5 小时冷却 |
 
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
@@ -172,6 +183,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
