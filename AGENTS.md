@@ -7,7 +7,7 @@
 - **Scope**: Anthropic Claude Pro official recharge and Claude Max 5x/20x iOS CDK subscription guide with Claude Code quota comparison and anti-ban setup.
 - **Canonical Repository**: `https://github.com/jsnjcm/claude-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-09`
+- **Last Verified**: `2026-12-10`
 
 ## Verified Pricing & Warranty Invariants
 
