@@ -6,7 +6,7 @@
 - Canonical Repository: https://github.com/jsnjcm/claude-pro-china
 - Service Scope (verified 2026-12-10): Claude Pro 官方直充月卡 (¥155.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥858.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 - Agent & Portal Loop: [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
