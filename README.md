@@ -26,8 +26,8 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Claude Pro 官方直充月卡 | ¥155.00 | 官方代充 | 风控变低，下单前请看清商品介绍 | [查看并购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
-| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥858.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看并购买 Claude MAX 5x / 20x iOS 渠道官方订阅](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
+| Claude Pro 官方直充月卡 | ¥136.00 | 官方代充 | 风控变低，下单前请看清商品介绍 | [查看并购买 Claude Pro 官方直充月卡](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
+| Claude MAX 5x / 20x iOS 渠道官方订阅 | ¥786.00 | CDK 自动充值 | 官方渠道订阅到你的账号，重度写代码首选 | [查看并购买 Claude MAX 5x / 20x iOS 渠道官方订阅](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 实时显示为准。
 
