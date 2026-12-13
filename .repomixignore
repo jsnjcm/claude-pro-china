@@ -1,0 +1,5 @@
+# Exclude repository housekeeping metadata from Repomix / LLM context bundles
+.meta.json
+.gitignore
+.cursorrules
+.DS_Store
