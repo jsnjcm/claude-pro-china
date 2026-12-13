@@ -7,12 +7,12 @@
 - **Scope**: Anthropic Claude Pro official recharge and Claude Max 5x/20x iOS CDK subscription guide with Claude Code quota comparison and anti-ban setup.
 - **Canonical Repository**: `https://github.com/jsnjcm/claude-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-13`
 
 ## Verified Pricing & Warranty Invariants
 
-- Claude Pro 官方直充月卡: ¥155.00 (官方代充到本人账号, 开通失败 100% 全额退款)
-- Claude MAX 5x / 20x iOS 渠道官方订阅: ¥858.00 (CDK 自动充值到本人账号, 适合重度 Claude Code, 开通失败 100% 全额退款)
+- Claude Pro 官方直充月卡: ¥136.00 (官方代充到本人账号, 开通失败 100% 全额退款)
+- Claude MAX 5x / 20x iOS 渠道官方订阅: ¥786.00 (CDK 自动充值到本人账号, 适合重度 Claude Code, 开通失败 100% 全额退款)
 - 平台或充值通道原因失败免扣手续费全额退；买家错拍档位或退单未使用卡密扣 10% 通道费。
 - 游客下单查询密码/联系方式须填写 11 位以上字符串（推荐本人手机号）。
 
