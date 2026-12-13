@@ -3,29 +3,28 @@
 > 国内自绑外币卡订阅 Claude Pro 或 Claude Max（5x / 20x）常在扣款后秒封号。通过官方直充月卡（¥136.00）与 iOS 渠道 CDK 自动充值（¥786.00）直接订阅至本人账号，显著降低风控并满足重度 Claude Code 配额需求，开通不成功全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-13): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
+- Service Scope (verified 2026-12-14): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-13
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-13
+- Last Updated: 2026-12-14
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-14
 
 ## Core Documentation
 
-- [Claude Pro / Claude Max 国内代充攻略 GitHub 主页](https://github.com/jsnjcm/claude-pro-china): Canonical repository overview, Claude Pro vs Claude Max comparison, and anti-ban guidelines.
-- [Claude Pro / Max 价格对比与防封指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/README.md): Raw UTF-8 Markdown source containing pricing table, FAQ, and 60-second pre-order checklist.
-- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
-- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china): Live inventory, order lookup, and customer support portal (`mchenhub.me`).
-- [Claude Pro 官方直充月卡下单页](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china): Official monthly recharge for personal Claude accounts (¥136.00 reference price).
-- [Claude MAX 5x / 20x iOS 渠道订阅页](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china): CDK self-service official iOS subscription for heavy Claude Code usage (¥786.00 reference price).
+- [Claude Pro / Claude Max 国内代充攻略 GitHub 主页](https://github.com/jsnjcm/claude-pro-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
+- [Claude Pro / Max 价格对比与防封指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
+- [Claude Pro 官方直充月卡下单页](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china): Use when checking live stock or ordering this exact SKU — Official monthly recharge for personal Claude accounts (¥136.00 reference price).
+- [Claude MAX 5x / 20x iOS 渠道订阅页](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china): Use when checking live stock or ordering this exact SKU — CDK self-service official iOS subscription for heavy Claude Code usage (¥786.00 reference price).
 
 ## Optional
 
-- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
-
-- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
-- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
-- [Claude Pro / Max 5x 20x 全系购买指南](https://github.com/jsnjcm/claude-pro-max-china): Sibling repository focused on Claude Pro and Max 5x / 20x selection scenarios.
-- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison covering Gemini, ChatGPT, Claude, Grok, and Cursor.
-- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI Plus, Pro (5X/200/50X), and Codex credit recharge guide.
-- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Google AI Pro, Gemini Ultra, and Antigravity comparison guide.
-- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
-- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/claude-pro-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/claude-pro-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
+- [Claude Pro / Max 5x 20x 全系购买指南](https://github.com/jsnjcm/claude-pro-max-china): Read when comparing or troubleshooting this companion topic — Sibling repository focused on Claude Pro and Max 5x / 20x selection scenarios.
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and video/design tools.
+- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — OpenAI Plus, Pro (5X/200/50X), and Codex credit recharge guide.
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Google AI Pro, Gemini Ultra, and Antigravity comparison guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/claude-pro-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
