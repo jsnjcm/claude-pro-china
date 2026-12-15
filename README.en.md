@@ -25,8 +25,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Claude Pro Official Top-Up (1 Month) | **¥136.00** | Official Top-Up | Recharged directly to your account; lower payment ban risk | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
-| Claude MAX 5x / 20x iOS Official Subscription | **¥786.00** | CDK Auto-Delivery | Official iOS channel CDK applied to your own account; best for heavy Claude Code | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
+| Claude Pro Official Top-Up (1 Month) | **¥136.00** | Official Top-Up | Recharged directly to your account; lower payment ban risk | [Order Claude Pro Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
+| Claude MAX 5x / 20x iOS Official Subscription | **¥786.00** | CDK Auto-Delivery | Official iOS channel CDK applied to your own account; best for heavy Claude Code | [Order Claude MAX 5x / 20x iOS Official Subscription](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
 
 ### Official USD Benchmarks & Savings
 
