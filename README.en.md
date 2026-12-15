@@ -1,8 +1,8 @@
 # Claude Pro & Max China Recharge Guide: Official Top-Up & iOS CDK (Claude Code)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 Binding foreign or virtual cards to **Claude Pro** or **Claude Max (5x / 20x)** from China often triggers immediate account bans. Subscribing via **Claude Pro Official Monthly Top-Up (¥136.00)** or **Claude MAX 5x/20x iOS Official CDK (¥786.00)** directly onto your own account reduces payment risk and unlocks heavy **Claude Code** quotas, with a **100% full refund** if activation fails.
 
@@ -54,26 +54,26 @@ Platform or channel activation failures receive a **100% full refund** with zero
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [claude-pro-max-china](https://github.com/jsnjcm/claude-pro-max-china)
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
-- [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china)
-- [gemini-3months-antigravity-china](https://github.com/jsnjcm/gemini-3months-antigravity-china)
-- [gemini-pro-ultra-china](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
-- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
-- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
+- [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
+- [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **Anthropic 官方定价参考**：[Anthropic 定价文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing) ｜ [Claude 官方订阅页（claude.ai/pricing）](https://claude.ai/pricing)
-- **Anthropic 官方帮助与订阅支持**：[Claude 官方支持中心（support.claude.com）](https://support.claude.com/en/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **Anthropic Official Pricing**: [Anthropic Pricing Docs (platform.claude.com)](https://platform.claude.com/docs/en/pricing) | [Claude Pricing (claude.ai/pricing)](https://claude.ai/pricing)
+- **Anthropic Official Support**: [Claude Support Center (support.claude.com)](https://support.claude.com/en/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

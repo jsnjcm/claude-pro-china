@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/claude-pro-china
 - Service Scope (verified 2026-12-14): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Agent & Portal Loop: [English](./README.en.md) | [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [Gitingest 上下文](https://gitingest.com/jsnjcm/claude-pro-china) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
@@ -217,7 +217,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 
 - **Anthropic 官方定价参考**：[Anthropic 定价文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing) ｜ [Claude 官方订阅页（claude.ai/pricing）](https://claude.ai/pricing)
 - **Anthropic 官方帮助与订阅支持**：[Claude 官方支持中心（support.claude.com）](https://support.claude.com/en/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）
