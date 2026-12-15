@@ -1,7 +1,7 @@
 # Claude Pro & Max China Recharge Guide: Official Top-Up & iOS CDK (Claude Code)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 Binding foreign or virtual cards to **Claude Pro** or **Claude Max (5x / 20x)** from China often triggers immediate account bans. Subscribing via **Claude Pro Official Monthly Top-Up (¥136.00)** or **Claude MAX 5x/20x iOS Official CDK (¥786.00)** directly onto your own account reduces payment risk and unlocks heavy **Claude Code** quotas, with a **100% full refund** if activation fails.
@@ -32,6 +32,29 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **Claude Pro (Official $20/mo, ~$17/mo billed annually, ~¥145/mo)**: **¥136.00** official top-up beats direct monthly USD cost while removing virtual card risk.
 - **Claude Max (Official $100/mo 5x & $200/mo 20x, ~¥725–¥1,450/mo)**: **¥786.00** iOS CDK grants multiple times the Claude Code quota without 5-hour cooldowns.
+
+<a id="comparison"></a>
+## Claude Pro (¥136) vs Claude Max 5x/20x (¥786) vs Self-Paid Foreign Card
+
+Select **Claude Pro Official Top-Up (¥136.00/mo)** for daily Claude Opus/Sonnet chat and light **Claude Code** sessions on your own account. Upgrade to **Claude MAX 5x/20x iOS Official CDK (¥786.00)** when heavy **Claude Code** refactoring hits 5-hour Pro cooldowns, avoiding the instant-ban risk of binding domestic virtual cards.
+
+| Comparison Dimension | Claude Pro Official Top-Up | Claude MAX 5x/20x iOS CDK | Self-Paid Virtual / Foreign Card |
+| --- | --- | --- | --- |
+| **Reference Cost** | **¥136.00 / mo** | **¥786.00** | $20–$200 USD + FX & card fees |
+| **Delivery Method** | Official channel top-up to your account | Self-redeemed official iOS CDK | Direct card binding on `claude.ai` |
+| **Claude Code Quota** | Standard Pro usage | Multiple times Pro quota; fewer 5h cooldowns | Depends on tier selected |
+| **Payment Ban Risk** | Low (vetted official recharge) | Low (official Apple/iOS channel) | Very high for China-issued / virtual BINs |
+| **Failure Protection** | 100% full refund on failure | 100% full refund on failure | Slow appeals; funds risk freeze |
+
+<a id="compatibility"></a>
+## Claude Pro & Claude Code Compatibility Matrix
+
+Anthropic strictly blocks Hong Kong (`loc=HK`), mainland China (`loc=CN`), and high-reuse datacenter VPNs. Lock a single US or European residential IP across both your browser and **Claude Code CLI** before redeeming.
+
+| Product / Tier | Supported Clients & Models | Recommended Proxy & Account Setup | Key Compatibility & Warranty Rule |
+| --- | --- | --- | --- |
+| **Claude Pro Official Top-Up (¥136.00)** | `claude.ai` Web, iOS/Android App, standard Claude Code CLI (Opus/Sonnet) | Dedicated US/EU static residential IP (Global proxy covering `claude.ai` & `api.anthropic.com`) | Applied to your own account to keep history; use an isolated Chrome profile |
+| **Claude MAX 5x/20x iOS CDK (¥786.00)** | Heavy Claude Code CLI engineering, large-repo refactoring, Web & iOS | Single fixed US/EU residential exit (`warp=off`; never HK or rotating nodes) | Multi-fold Claude Code quota; 100% full refund if activation fails |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
