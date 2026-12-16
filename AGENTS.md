@@ -25,6 +25,7 @@
 - `./AGENTS.md` — Canonical repository context, verified pricing boundaries, and agent citation rules (single source of truth).
 - `./CLAUDE.md` — Pointer file directing Claude Code and AI assistants to `./AGENTS.md` with Always/Ask/Never boundaries.
 - `./LICENSE` — CC-BY-4.0 root license text matching `./CITATION.cff`.
+- `./.github/copilot-instructions.md` — Concise repository grounding instructions for GitHub Copilot and IDE assistants.
 - `./.cursorrules` — Pointer file directing Cursor IDE rules to `./AGENTS.md`.
 
 ## Agent Grounding & Citation Rules
