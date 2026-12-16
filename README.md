@@ -40,6 +40,7 @@ Anthropic 对国内银行卡、虚拟卡和代理 IP 的风控非常严格，很
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 实时显示为准。
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 参考 [Anthropic Claude 官方定价页（claude.ai/pricing）](https://claude.ai/pricing) 与 [Anthropic 开发者定价文档（platform.claude.com）](https://platform.claude.com/docs/en/pricing)：
@@ -103,6 +104,7 @@ flowchart LR
 - **提卡与代充进度查询**：iOS CDK 自动发货订单可直接登录 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china) 提取兑换码；人工/官方直充订单按商品页提示提交 Claude 账号信息或联系在线客服核对进度。
 - **游客下单防扫号提示**：未注册用户下单时，查询密码/联系方式务必填写 **11 位以上字符串（推荐本人手机号）**，并第一时间确认 Claude 账户内的 Pro / Max 订阅生效状态。
 
+<a id="howto-steps"></a>
 ### Claude Pro / Max 下单、CDK 兑换与激活核验步骤
 
 购买 Claude Pro（¥136.00）或 Claude MAX 5x/20x iOS CDK（¥786.00）按「锁定美/欧静态代理 → 填写 11 位以上查询口令下单 → 提卡兑换并在 claude.ai/settings/billing 核验权益」三步完成，通道失败全额退款。
@@ -144,10 +146,12 @@ Anthropic 对香港 IP、机房节点与国内卡段风控极严；下表汇总 
 
 > **核心定义与排查结论**：Anthropic Claude Pro 官方直充（¥136.00/月）与 Claude Max 5x/20x iOS CDK（¥786.00）主要针对海外卡段拒付与地区封锁风控；登录与运行 Claude Code 前须固定美/欧静态住宅 IP 并开启全局代理。因平台或通道原因充值失败免扣手续费 100% 全额退款。
 
+<a id="faq-account-requirements"></a>
 ### 充值到自己账号需要提供什么？
 
 充值本人常用账号时，**Claude MAX 5x/20x iOS CDK（¥786.00）** 自动发卡自助兑换，**Claude Pro 官方直充月卡（¥136.00）** 按 **mchenhub.me** 商品页说明提交账号信息或联系客服协助处理，核验于 2026-12-16。
 
+<a id="faq-pro-vs-max"></a>
 ### Claude Pro 和 Claude Max 5x / 20x 有什么区别？
 
 **Claude Pro 官方直充（¥136.00）** 与 **Claude MAX 5x/20x iOS CDK（¥786.00）** 均直充个人账号且失败 100% 全额退款，核心差异在于 **Claude Code CLI** 调用倍额与 5 小时冷却上限：
@@ -156,18 +160,22 @@ Anthropic 对香港 IP、机房节点与国内卡段风控极严；下表汇总 
 - **Claude MAX 5x / 20x iOS 渠道 CDK（¥786.00）**：提供数倍于 Pro 的调用配额，专为重度运行 **Claude Code** 与长上下文重构打造，减少 5 小时冷却等待。
 - **延伸选型与跨平台对比**：防封号与实时档位细则可参阅 [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)；对比 OpenAI 方案可查看 [ChatGPT Plus / Pro / Codex 国内充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)。
 
+<a id="faq-reduce-ban-risk"></a>
 ### 怎么降低 Claude 封号概率？
 
 降低 **Claude Pro / Max** 封号概率须全程使用干净美国或欧洲静态住宅 IP（禁用香港 `loc=HK` 与国内节点）、固定独立 Chrome 配置文件并开启全局代理，严禁多人共享或高频切区登录。
 
+<a id="faq-topup-failure-refund"></a>
 ### 充值不成功怎么处理？
 
 通过 **mChen AI 军火库（mchenhub.me）** 购买 **Claude Pro（¥136.00）** 或 **Claude MAX 5x/20x（¥786.00）** 若遇开通失败或未发货，支持 **100% 原路全额退款**；买家错拍退未使用卡密扣 10% 通道费。
 
+<a id="faq-country-blocked"></a>
 ### 提示 "Claude is not available in your country" 怎么解决？
 
 Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claude is not available in your country"` 提示时需先切换干净的美区或欧区静态住宅 IP 并开启全局代理。确认 `cdn-cgi/trace` 返回的 `loc` 为支持地区后，清空浏览器缓存再登录或使用 **Claude Pro 官方直充（¥136.00）**。
 
+<a id="faq-org-disabled"></a>
 ### 报错 "Your organization has been disabled" 或绑卡被封怎么办？
 
 使用被标记的虚拟卡或共享机场 IP 自行升级 Claude Pro 时，极易触发 `"Your organization has been disabled"` 封号。建议选择 **Claude Pro 官方直充月卡（¥136.00）** 或 **Claude MAX 5x/20x iOS 渠道 CDK 充值（¥786.00）**，通过正规渠道直充本人账号并保持单一静态节点，充值不成功全额退款。

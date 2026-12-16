@@ -32,6 +32,7 @@ Verified on 2026-12-16 on mchenhub.me, both Claude SKUs apply directly to your p
 | Claude Pro Official Top-Up (1 Month) | **¥136.00** | Official Top-Up | Recharged directly to your account; lower payment ban risk | [Order Claude Pro Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/46?r=claude-pro-china) |
 | Claude MAX 5x / 20x iOS Official Subscription | **¥786.00** | CDK Auto-Delivery | Official iOS channel CDK applied to your own account; best for heavy Claude Code | [Order Claude MAX 5x / 20x iOS Official Subscription](https://mchen-go.jsnjcm-go.workers.dev/item/127?r=claude-pro-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Compared on 2026-12-16 against Anthropic's $20/mo (~¥145) Pro and $100–$200/mo (~¥725–¥1,450) Max tiers, ¥136.00 Official Top-Up cuts monthly Pro spend while eliminating virtual-card instant bans, and ¥786.00 iOS CDK unlocks multi-fold Claude Code CLI throughput on your own personal account.
@@ -76,10 +77,12 @@ Subscribing to Claude Pro (¥136.00) or Max iOS CDK (¥786.00) takes three steps
 
 Verified on 2026-12-16, these answers address the two most frequent Claude Code blockers in mainland China: mandatory static US or EU residential IP routing (strictly excluding `loc=HK`/`loc=CN` and rotating nodes) and the 100% platform-failure refund vs. 10% buyer-error channel-fee policy.
 
+<a id="faq-network-exit"></a>
 ### Which network exit is required for Claude Pro / Claude Code?
 
 Verified on 2026-12-16, both `claude.ai` and Claude Code CLI (`api.anthropic.com`) require a single static US or EU residential IP (`loc=US` or `loc=GB`, `warp=off`) in global proxy mode. Hong Kong (`loc=HK`), mainland China (`loc=CN`), and rotating datacenter nodes trigger immediate bans.
 
+<a id="faq-refund-boundary"></a>
 ### What is the refund boundary if top-up fails?
 
 Under mchenhub.me terms verified 2026-12-16, Claude Pro (¥136.00) and Max iOS CDK (¥786.00) activation failures caused by platform or channel errors receive a 100% full refund with zero deductions. Buyer tier mistakes or unused CDK cancellations deduct a 10% channel fee.
