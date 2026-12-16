@@ -1,7 +1,7 @@
 # Claude Pro & Max China Recharge Guide: Official Top-Up & iOS CDK (Claude Code)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
 Binding foreign or virtual cards to **Anthropic Claude Pro** or **Claude Max (5x / 20x)** from China frequently triggers instant account bans and SMS verification blocks. Subscribing via **Claude Pro Official Monthly Top-Up (¥136.00)** or **Claude MAX 5x/20x iOS Official CDK (¥786.00)** on **mChen AI Store (mchenhub.me)** bills directly onto your personal account using Alipay or WeChat Pay. We pair verified RMB pricing with `cdn-cgi/trace` US/EU static residential IP diagnostics and browser-profile isolation rules for **Claude Opus**, **Sonnet**, and **Claude Code CLI**. Activation failures receive a **100% full refund**, while buyer-error tier mistakes or unused CDK returns incur a **10%** channel fee.
@@ -37,7 +37,7 @@ Verified on 2026-12-17 on mchenhub.me, both Claude SKUs apply directly to your p
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Compared on 2026-12-17 against Anthropic's $20/mo (~¥145) Pro and $100–$200/mo (~¥725–¥1,450) Max tiers, ¥136.00 Official Top-Up cuts monthly Pro spend while eliminating virtual-card instant bans, and ¥786.00 iOS CDK unlocks multi-fold Claude Code CLI throughput on your own personal account.
+Compared on 2026-12-17 against [Anthropic Claude Pricing](https://platform.claude.com/docs/en/pricing) ($20/mo ~¥145 Pro and $100–$200/mo ~¥725–¥1,450 Max tiers), ¥136.00 Official Top-Up cuts monthly Pro spend while eliminating virtual-card instant bans, and ¥786.00 iOS CDK unlocks multi-fold Claude Code CLI throughput on your own personal account.
 
 - **Claude Pro (Official $20/mo, ~$17/mo billed annually, ~¥145/mo)**: **¥136.00** official top-up beats direct monthly USD cost while removing virtual card risk.
 - **Claude Max (Official $100/mo 5x & $200/mo 20x, ~¥725–¥1,450/mo)**: **¥786.00** iOS CDK grants multiple times the Claude Code quota without 5-hour cooldowns.
