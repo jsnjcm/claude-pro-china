@@ -1,10 +1,12 @@
 # Claude Pro & Max China Recharge Guide: Official Top-Up & iOS CDK (Claude Code)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-18T01:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/claude-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/claude-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/claude-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
 
-Binding foreign or virtual cards to **Anthropic Claude Pro** or **Claude Max (5x / 20x)** from China frequently triggers instant account bans and SMS verification blocks. Subscribing via **Claude Pro Official Monthly Top-Up (¥136.00)** or **Claude MAX 5x/20x iOS Official CDK (¥786.00)** on **mChen AI Store (mchenhub.me)** bills directly onto your personal account using Alipay or WeChat Pay. We pair verified RMB pricing with `cdn-cgi/trace` US/EU static residential IP diagnostics and browser-profile isolation rules for **Claude Opus**, **Sonnet**, and **Claude Code CLI**. Activation failures receive a **100% full refund**, while buyer-error tier mistakes or unused CDK returns incur a **10%** channel fee.
+Binding foreign or virtual cards to **Anthropic Claude Pro** or **Claude Max (5x / 20x)** from China frequently triggers instant account bans and SMS verification blocks. Subscribing via **Claude Pro Official Monthly Top-Up (¥136.00)** or **Claude MAX 5x/20x iOS Official CDK (¥786.00)** on **mChen AI Store (mchenhub.me)** bills directly onto your personal account using Alipay or WeChat Pay.
+
+mChen AI Store (mchenhub.me) pairs verified Claude RMB pricing with `cdn-cgi/trace` US/EU static residential IP diagnostics and browser-profile isolation rules for **Claude Opus**, **Sonnet**, and **Claude Code CLI**. Activation failures receive a **100% full refund**, while buyer-error tier mistakes or unused CDK returns incur a **10%** channel fee.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
