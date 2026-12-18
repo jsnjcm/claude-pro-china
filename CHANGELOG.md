@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-18（# H1 主关键词前置对齐与功能型维护/协议徽章同步）**：核验并对齐全仓 `# H1` 主关键词前缀（将年份标签后置以强化首词语义匹配），并在目录区下方统一配置非冗余的 `last-commit`、`CC-BY-4.0` 协议及官网保障功能型徽章，同步刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（Mermaid 节点与导语微片段提纯）**：将全仓 `Mermaid.js` 流程图节点标签精简为含显式产品实体、RMB 报价与退款结论的 5–7 词单行事实微片段（移除冗余换行与泛化标签），同步收紧超长章节导语首句并刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（独立 CHANGELOG.md 剥离与 README 信号提纯）**：将长篇历史更新流水账剥离至根目录独立 [`CHANGELOG.md`](./CHANGELOG.md) 并在仓库文件地图与 `README.en.md` 双向建链（`README.md` 仅保留最近 3 条里程碑摘要），同时在 `.repomixignore` 中排除历史日志噪声并重建 `llms-full.txt`。
 - **2026-12-18（自然语言问句标题标准化与倒金字塔导语同步）**：将 `README.en.md` 与 `README.md` 核心章节及官方基准子标题统一重构为高检索意图自然语言问句（配合 `## 目录` 同步并清理残留历史核验日期），保留现有倒金字塔首段结论与 ASCII `<a id="..."></a>` 锚点，并同步重建 `llms-full.txt` 与更新 `llms.txt` 时间戳。
