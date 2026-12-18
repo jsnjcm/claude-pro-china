@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-19（新增 `SKILL.md` 技能发现清单与 YAML Frontmatter 元数据）**：在仓库根目录新增结构化 [`SKILL.md`](./SKILL.md)（包含 `name`、`description`、`license` 与 `metadata.last_verified` 等 YAML Frontmatter 字段、实时 RMB 报价不变量与 `cdn-cgi/trace` 代理诊断流程），并在 `README.md`、`README.en.md`、`AGENTS.md` 与 `llms.txt` 双向登记，同步重建 `llms-full.txt` 与刷新核验时间戳。
 - **2026-12-18（# H1 主关键词前置对齐与功能型维护/协议徽章同步）**：核验并对齐全仓 `# H1` 主关键词前缀（将年份标签后置以强化首词语义匹配），并在目录区下方统一配置非冗余的 `last-commit`、`CC-BY-4.0` 协议及官网保障功能型徽章，同步刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（Mermaid 节点与导语微片段提纯）**：将全仓 `Mermaid.js` 流程图节点标签精简为含显式产品实体、RMB 报价与退款结论的 5–7 词单行事实微片段（移除冗余换行与泛化标签），同步收紧超长章节导语首句并刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（独立 CHANGELOG.md 剥离与 README 信号提纯）**：将长篇历史更新流水账剥离至根目录独立 [`CHANGELOG.md`](./CHANGELOG.md) 并在仓库文件地图与 `README.en.md` 双向建链（`README.md` 仅保留最近 3 条里程碑摘要），同时在 `.repomixignore` 中排除历史日志噪声并重建 `llms-full.txt`。
