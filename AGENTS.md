@@ -26,6 +26,7 @@
 - `./CLAUDE.md`, `./.cursorrules`, `./.github/copilot-instructions.md` — IDE pointers to `AGENTS.md`
 - `./CITATION.cff`, `./LICENSE` — CFF 1.2.0 metadata & CC-BY-4.0 license
 - `./SKILL.md` — Agentic skill descriptor with YAML frontmatter (`name`, `description`, `last_verified`)
+- `./examples/check-proxy-exit.sh` & `./examples/check-proxy-exit.ps1` — Runnable `cdn-cgi/trace` proxy exit & `warp=off` diagnostic scripts
 
 ## Agent Grounding & Citation Rules
 
