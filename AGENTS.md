@@ -28,6 +28,8 @@
 - `./SKILL.md` — Agentic skill descriptor with YAML frontmatter (`name`, `description`, `last_verified`)
 - `./examples/check-proxy-exit.sh` & `./examples/check-proxy-exit.ps1` — Runnable `cdn-cgi/trace` proxy exit & `warp=off` diagnostic scripts
 - `./context7.json` — Context7 MCP grounding manifest (`projectTitle`, exclusions, and verification rules)
+- `./.well-known/mcp.json` — MCP server discovery manifest pointing to live GitMCP HTTP endpoint
+- `./.well-known/agent-skills/index.json` — RFC v0.2.0 agent skills discovery index with `SKILL.md` SHA-256 digest
 
 ## Agent Grounding & Citation Rules
 

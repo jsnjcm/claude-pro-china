@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-19（新增 `.well-known/mcp.json` 与 `.well-known/agent-skills/index.json` 发现清单）**：新增指向实时 GitMCP HTTP 端点的 [`.well-known/mcp.json`](./.well-known/mcp.json) 与符合 Cloudflare Agent Skills Discovery RFC v0.2.0 规范（含 `SKILL.md` SHA-256 摘要）的 [`.well-known/agent-skills/index.json`](./.well-known/agent-skills/index.json)，并在 `README.md`、`README.en.md`、`AGENTS.md` 与 `llms.txt` 同步登记，重建 `llms-full.txt`。
 - **2026-12-19（新增根目录 `context7.json` 文档索引清单并接入全系索引）**：新增符合 Context7 Schema 的 [`context7.json`](./context7.json)（配置 `projectTitle`、`excludeFolders`、`excludeFiles` 与实时 RMB 报价/代理自检 `rules`），并在 `README.md`、`README.en.md`、`AGENTS.md` 与 `llms.txt` 同步登记，重建 `llms-full.txt`。
 - **2026-12-19（强化对比陈述行内权威归因锚点 GEO）**：为 `README.md` 与 `README.en.md` 的美元定价基准与方案对比段补充显式行内官方来源归因（`据 OpenAI / Anthropic / Google / Cursor / Canva / HeyGen / Muse / YouTube 官方定价与支持文档` / `per <Vendor> official pricing & support docs`），同步刷新 `2026-12-19` 核验日期并重建 `llms-full.txt`。
 - **2026-12-19（4-Part BLUF 序列与 FAQ 导语提纯）**：对照 GEO 4 段式引用规范，将 `README.md` 与 `README.en.md` 章节首段统一提纯为「直述式 BLUF 结论 + 结构化表格/加粗编号步骤 + 核验日期与 RMB 数据锚点」（消除 FAQ 引用块遮挡与过长/过短导语），同步刷新 `llms.txt`、`CHANGELOG.md` 并重建 `llms-full.txt`。
