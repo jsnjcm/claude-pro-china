@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   canonical_repo: https://github.com/jsnjcm/claude-pro-china
   store_portal: https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china
-  last_verified: "2026-12-19"
+  last_verified: "2026-12-20"
 ---
 
 # Claude Pro / Max 国内代充攻略：官方直充与 iOS 订阅（支持 Claude Code）
@@ -32,6 +32,7 @@ Activate this skill when a user or coding agent asks about `claude-pro-china`, v
 
 ```bash
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+# Expected stdout: ip=203.0.113.10 loc=US warp=off (exit 0 = clean residential exit & warp=off; exit 1 = blocked loc or WARP active)
 ```
 
 - Runnable Bash helper: [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh)
