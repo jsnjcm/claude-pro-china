@@ -231,7 +231,7 @@ Anthropic 尚未对中国大陆地区开放 Claude 服务，访问出现 `"Claud
 - [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 - [反重力 Antigravity 体验 3 个月 ¥22.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
 - [YouTube Premium 油管会员月费 CDK 开通攻略（¥62.00）](https://github.com/jsnjcm/youtube-premium-china)
 
