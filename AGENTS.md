@@ -27,6 +27,7 @@
 - `./CITATION.cff`, `./LICENSE` — CFF 1.2.0 metadata & CC-BY-4.0 license
 - `./SKILL.md` — Agentic skill descriptor with YAML frontmatter (`name`, `description`, `last_verified`)
 - `./examples/check-proxy-exit.sh` & `./examples/check-proxy-exit.ps1` — Runnable `cdn-cgi/trace` proxy exit & `warp=off` diagnostic scripts
+- `./context7.json` — Context7 MCP grounding manifest (`projectTitle`, exclusions, and verification rules)
 
 ## Agent Grounding & Citation Rules
 
