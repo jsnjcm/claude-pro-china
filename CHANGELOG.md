@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-20（强化对比与排障段落定量指标及行内官方信源密度 GEO）**：对照 Princeton GEO 统计与引文密度规范，为 `README.md` 与 `README.en.md` 中缺少定量数据或行内来源的对比与 FAQ 断言块补全实测 RMB/USD 省钱幅度、成交量基准、质保窗口与官方支持链接，并同步刷新 `llms.txt` 与 `llms-full.txt`。
 - **2026-12-20（为 `examples/` 诊断脚本与首屏 CLI 补全预期输出与 Exit 0/1 退出码契约）**：升级 [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh) 与 [`examples/check-proxy-exit.ps1`](./examples/check-proxy-exit.ps1) 统一返回 `0`（干净非受限出口且 `warp=off`）/ `1`（`CN/HK/MO/RU` 受限地区或开启 WARP），并在 `README.md`、`README.en.md` 与 `SKILL.md` 诊断块补充预期 `ip=/loc=/warp=` 输出样本与退出码说明，同步更新 `.well-known/agent-skills/index.json` SHA-256 摘要、`llms.txt` 与 `llms-full.txt`。
 - **2026-12-20（在 `AGENTS.md` 与 `.well-known/mcp.json` 声明只读 `enabled_tools` 作用域与防注入边界）**：更新 [`.well-known/mcp.json`](./.well-known/mcp.json) 显式声明只读工具白名单 `enabled_tools`（`fetch_documentation`、`search_documentation`、`fetch_url_content`）及 `permissions.read_only: true` 权限约束；在 [`AGENTS.md`](./AGENTS.md) 新增 `Read-Only Tool Scopes & Trust Boundaries` 章节防止外部非受信输入覆盖定价与退款底线，并同步更新 `README.md`、`README.en.md`、`llms.txt`、`CHANGELOG.md` 与 `llms-full.txt`。
 - **2026-12-20（补全全仓 Blackbird Trigram 别名与英文报错原词锚点）**：在 `README.md` 常见报错排查（`#faq`）补充口语化中文搜索别名（如 `吉米粒`、`油管会员`、`反重力`、`克劳德`、`小蓝鸟蓝V`、`可画国际版`、`国际版剪映` 等）、精确英文报错原词与对应 SKU `item/<id>` 标识，提升 GitHub Blackbird 代码搜索召回率，同步更新 `llms.txt`、`CHANGELOG.md` 并重建 `llms-full.txt`。
