@@ -18,6 +18,32 @@
 
 ## Documentation Map
 
+```text
+claude-pro-china/
+├── README.md                          # Primary Chinese pricing, anti-ban & FAQ guide
+├── README.en.md                       # English RMB/USD benchmarks & quick-start digest
+├── llms.txt                           # <=10 KB curated AI navigation index
+├── llms-full.txt                      # Single-pass full-context Markdown bundle
+├── AGENTS.md                          # Canonical pricing, warranty & read-only agent invariants
+├── CLAUDE.md                          # Claude Code instructions importing @AGENTS.md
+├── SKILL.md                           # YAML-frontmatter agent skill descriptor
+├── CITATION.cff                       # CFF 1.2.0 CC-BY-4.0 citation metadata
+├── CHANGELOG.md                       # Chronological price & GEO verification log
+├── context7.json                      # Context7 MCP grounding & exclusion rules
+├── .cursorrules                       # Cursor IDE agent pointer to AGENTS.md
+├── .gitattributes                     # Linguist Markdown detection & generated-file rules
+├── .repomixignore                     # Token-budget exclusions for Repomix & Gitingest
+├── .github/
+│   └── copilot-instructions.md        # GitHub Copilot workspace instructions
+├── .well-known/
+│   ├── mcp.json                       # GitMCP HTTP & progressive_discovery manifest
+│   └── agent-skills/
+│       └── index.json                 # RFC v0.2.0 SKILL.md SHA-256 discovery index
+└── examples/
+    ├── check-proxy-exit.sh            # Bash cdn-cgi/trace & warp=off Exit 0/1 check
+    └── check-proxy-exit.ps1           # PowerShell cdn-cgi/trace & warp=off check
+```
+
 - `./README.md` — Primary Chinese guide (RMB pricing, diagnostics, FAQ)
 - `./README.en.md` — English digest (RMB/USD benchmarks, quick start)
 - `./llms.txt` — Curated AI index (`<=10 KB`, `<=20` links)
