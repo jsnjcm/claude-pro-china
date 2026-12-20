@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/claude-pro-china",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) China subscription guide for Anthropic Claude Pro Official Top-Up (¥136.00/mo) and Claude MAX 5x/20x Official iOS CDK (¥786.00), covering Claude Opus/Sonnet, Claude Code CLI quotas, US/EU static residential IP setup, and 100% activation-failure refunds.",
   "url": "https://gitmcp.io/jsnjcm/claude-pro-china",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5684,
-        "approx_tokens": 1895
+        "bytes": 5647,
+        "approx_tokens": 1883
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4144,
-        "approx_tokens": 1382
+        "bytes": 4099,
+        "approx_tokens": 1367
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18025,
-        "approx_tokens": 6009
+        "bytes": 17781,
+        "approx_tokens": 5927
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 31484,
-        "approx_tokens": 10495
+        "bytes": 31197,
+        "approx_tokens": 10399
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 36520,
-        "approx_tokens": 12174
+        "bytes": 36173,
+        "approx_tokens": 12058
       }
     ]
   }
