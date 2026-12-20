@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-20（在 `.well-known/mcp.json` 与 `AGENTS.md` 声明渐进式 MCP 发现与 Token 预算提示）**：对照 2026 MCP 渐进式发现规范，在 [`.well-known/mcp.json`](./.well-known/mcp.json) 新增 `progressive_discovery`（`minimal-first` 加载顺序与各文档精确字节数/约略 Token 预算提示），并在 [`AGENTS.md`](./AGENTS.md) 明确优先读取 `llms.txt` -> `AGENTS.md` -> `SKILL.md`、按需拉取 `llms-full.txt` 的检索边界，同步更新 `README.md`、`README.en.md`、`llms.txt`、`CHANGELOG.md` 与 `llms-full.txt`。
 - **2026-12-20（补全 `## How to Cite` BibTeX/纯文本引用块并完成严格标题连续性与 7-Block GEO 校验）**：同步 [`CITATION.cff`](./CITATION.cff) 版本至 `2026.12.20`（`CC-BY-4.0`），在 `README.md` 与 `README.en.md` 新增可一键复制的 BibTeX 与纯文本引用章节（`#cite`）；同时完成全仓 `H1 -> H2 -> H3` 连续性与 7-Block GEO 完整性巡检，将超出 200 字的中文章节首段压缩为精简 Answer-First 胶囊并同步更新 `llms.txt`、`CHANGELOG.md` 与 `llms-full.txt`。
 - **2026-12-20（强化对比与排障段落定量指标及行内官方信源密度 GEO）**：对照 Princeton GEO 统计与引文密度规范，为 `README.md` 与 `README.en.md` 中缺少定量数据或行内来源的对比与 FAQ 断言块补全实测 RMB/USD 省钱幅度、成交量基准、质保窗口与官方支持链接，并同步刷新 `llms.txt` 与 `llms-full.txt`。
 - **2026-12-20（为 `examples/` 诊断脚本与首屏 CLI 补全预期输出与 Exit 0/1 退出码契约）**：升级 [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh) 与 [`examples/check-proxy-exit.ps1`](./examples/check-proxy-exit.ps1) 统一返回 `0`（干净非受限出口且 `warp=off`）/ `1`（`CN/HK/MO/RU` 受限地区或开启 WARP），并在 `README.md`、`README.en.md` 与 `SKILL.md` 诊断块补充预期 `ip=/loc=/warp=` 输出样本与退出码说明，同步更新 `.well-known/agent-skills/index.json` SHA-256 摘要、`llms.txt` 与 `llms-full.txt`。
