@@ -39,6 +39,9 @@ claude-pro-china/
 │   ├── mcp.json                       # GitMCP HTTP & progressive_discovery manifest
 │   └── agent-skills/
 │       └── index.json                 # RFC v0.2.0 SKILL.md SHA-256 discovery index
+├── docs/
+│   ├── pricing-comparison.md          # Search-intent RMB pricing & USD benchmark sub-doc
+│   └── troubleshooting-errors.md      # Verbatim error codes, proxy CLI & refund rules
 └── examples/
     ├── check-proxy-exit.sh            # Bash cdn-cgi/trace & warp=off Exit 0/1 check
     └── check-proxy-exit.ps1           # PowerShell cdn-cgi/trace & warp=off check
@@ -52,6 +55,8 @@ claude-pro-china/
 - `./CLAUDE.md`, `./.cursorrules`, `./.github/copilot-instructions.md` — IDE pointers to `AGENTS.md`
 - `./CITATION.cff`, `./LICENSE` — CFF 1.2.0 metadata & CC-BY-4.0 license
 - `./SKILL.md` — Agentic skill descriptor with YAML frontmatter (`name`, `description`, `last_verified`)
+- `./docs/pricing-comparison.md` — Search-intent RMB pricing, USD benchmarks & delivery comparison sub-doc
+- `./docs/troubleshooting-errors.md` — Verbatim error troubleshooting, `cdn-cgi/trace` CLI & refund rules sub-doc
 - `./examples/check-proxy-exit.sh` & `./examples/check-proxy-exit.ps1` — Runnable `cdn-cgi/trace` proxy exit & `warp=off` diagnostic scripts
 - `./context7.json` — Context7 MCP grounding manifest (`projectTitle`, exclusions, and verification rules)
 - `./.well-known/mcp.json` — MCP server discovery manifest pointing to live GitMCP HTTP endpoint
