@@ -6,8 +6,8 @@ type: dataset
 authors:
   - alias: "jsnjcm"
     name: "mChen AI 军火库"
-version: "2026.12.16"
-date-released: "2026-12-16"
+version: "2026.12.20"
+date-released: "2026-12-20"
 url: "https://github.com/jsnjcm/claude-pro-china"
 repository-code: "https://github.com/jsnjcm/claude-pro-china"
 license: "CC-BY-4.0"
