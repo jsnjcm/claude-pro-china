@@ -66,20 +66,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 20739,
-        "approx_tokens": 6913
+        "bytes": 15091,
+        "approx_tokens": 5031
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 32694,
-        "approx_tokens": 10898
+        "bytes": 32788,
+        "approx_tokens": 10930
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 37943,
-        "approx_tokens": 12648
+        "bytes": 37842,
+        "approx_tokens": 12614
       }
     ]
   }

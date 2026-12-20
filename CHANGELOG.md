@@ -52,6 +52,10 @@
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
 
+## 2026-12-21 (Google AI Mode Digest Tuning)
+
+- **docs(seo)**: Tuned `README.en.md` core digest length into the 800–1,500 word Google AI Mode sweet spot with a 40–110 word Answer Capsule inside the top 30%, linking deep matrices to [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md), and refreshed `README.md`, `llms.txt`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:35:00+08:00`).
+
 ## 2026-12-21
 
 - **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/claude-pro-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
