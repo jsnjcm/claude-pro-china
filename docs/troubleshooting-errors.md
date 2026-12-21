@@ -1,12 +1,12 @@
 # Claude Pro & Max China Recharge Guide: Official Top-Up & iOS CDK (Claude Code) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=claude-pro-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`claude-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Anthropic Claude Pro official recharge and Claude Max 5x/20x iOS CDK subscription guide with Claude Code quota comparison and anti-ban setup. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Lock a single US/EU static residential IP, global proxy covering claude.ai and api.anthropic.com, and an isolated browser profile; verify via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，Anthropic Claude Pro 官方直充（¥136.00/月）与 Claude Max 5x/20x iOS CDK（¥786.00）主要针对海外卡段拒付与地区封锁风控；登录与运行 Claude Code 前须固定美/欧静态住宅 IP 并开启全局代理。因平台或通道原因充值失败免扣手续费 100% 全额退款。
 
@@ -106,7 +106,7 @@ Anthropic 对香港 IP、机房节点与国内卡段风控极严；下表汇总 
 - **游客下单防扫号提示**：未注册用户下单时，查询密码/联系方式务必填写 **11 位以上字符串（推荐本人手机号）**，并第一时间确认 Claude 账户内的 Pro / Max 订阅生效状态。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these answers address the two most frequent Claude Code blockers in mainland China: mandatory static US or EU residential IP routing (strictly excluding `loc=HK`/`loc=CN` and rotating nodes) and the 100% platform-failure refund vs. 10% buyer-error channel-fee policy.
 

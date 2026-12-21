@@ -37,49 +37,49 @@
         "path": "llms.txt",
         "role": "curated-index",
         "bytes": 5762,
-        "approx_tokens": 1921
+        "approx_tokens": 1441
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
         "bytes": 6297,
-        "approx_tokens": 2099
+        "approx_tokens": 1575
       },
       {
         "path": "SKILL.md",
         "role": "skill-descriptor",
         "bytes": 3206,
-        "approx_tokens": 1069
+        "approx_tokens": 802
       },
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 6807,
-        "approx_tokens": 2269
+        "bytes": 6821,
+        "approx_tokens": 1706
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 12235,
-        "approx_tokens": 4079
+        "bytes": 12310,
+        "approx_tokens": 3078
       },
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 15225,
-        "approx_tokens": 5075
+        "bytes": 15369,
+        "approx_tokens": 3843
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 33428,
-        "approx_tokens": 11143
+        "bytes": 33327,
+        "approx_tokens": 8332
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 38482,
-        "approx_tokens": 12828
+        "bytes": 38392,
+        "approx_tokens": 9598
       }
     ]
   }
