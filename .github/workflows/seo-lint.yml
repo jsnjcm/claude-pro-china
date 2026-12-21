@@ -1,0 +1,124 @@
+name: SEO & Schema Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  seo-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate GEO manifests, schemas, and Markdown integrity
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, sys
+
+          errors = []
+
+          # 1. llms.txt <= 10 KB and <= 20 URLs
+          if not os.path.exists("llms.txt"):
+              errors.append("missing llms.txt")
+          else:
+              lt = open("llms.txt", encoding="utf-8").read()
+              lb = len(lt.encode("utf-8"))
+              urls = re.findall(r"https?://[^\s)>`'\x22]+", lt)
+              if lb > 10240:
+                  errors.append(f"llms.txt exceeds 10 KB ({lb} bytes)")
+              if len(urls) > 20:
+                  errors.append(f"llms.txt exceeds 20 URLs ({len(urls)} found)")
+
+          # 2. .well-known/mcp.json schema and byte-hint parity
+          mcp_path = ".well-known/mcp.json"
+          if not os.path.exists(mcp_path):
+              errors.append("missing .well-known/mcp.json")
+          else:
+              mcp = json.load(open(mcp_path, encoding="utf-8"))
+              if not mcp.get("permissions", {}).get("read_only"):
+                  errors.append(".well-known/mcp.json permissions.read_only must be true")
+              for hint in mcp.get("progressive_discovery", {}).get("token_budget_hints", []):
+                  hp = hint["path"]
+                  if not os.path.exists(hp):
+                      errors.append(f".well-known/mcp.json missing path: {hp}")
+                  else:
+                      raw = open(hp, "rb").read()
+                      disk_len = len(raw)
+                      lf_len = len(raw.replace(b"\r\n", b"\n"))
+                      if hint["bytes"] not in (disk_len, lf_len):
+                          errors.append(f".well-known/mcp.json bytes mismatch for {hp}: expected {hint['bytes']}, got {disk_len}/{lf_len}")
+
+          # 3. .well-known/agent-skills/index.json SHA-256 digest
+          idx_path = ".well-known/agent-skills/index.json"
+          if not os.path.exists(idx_path) or not os.path.exists("SKILL.md"):
+              errors.append("missing .well-known/agent-skills/index.json or SKILL.md")
+          else:
+              idx = json.load(open(idx_path, encoding="utf-8"))
+              skill_raw = open("SKILL.md", "rb").read()
+              sha_disk = hashlib.sha256(skill_raw).hexdigest()
+              sha_lf = hashlib.sha256(skill_raw.replace(b"\r\n", b"\n")).hexdigest()
+              digest = idx["skills"][0]["digest"].replace("sha256:", "")
+              if digest not in (sha_disk, sha_lf):
+                  errors.append(f"SKILL.md sha256 mismatch in {idx_path}")
+
+          # 4. context7.json and CITATION.cff
+          if not os.path.exists("context7.json"):
+              errors.append("missing context7.json")
+          else:
+              json.load(open("context7.json", encoding="utf-8"))
+
+          if not os.path.exists("CITATION.cff"):
+              errors.append("missing CITATION.cff")
+          else:
+              cff = open("CITATION.cff", encoding="utf-8").read()
+              for key in ("cff-version:", "title:", "url:", "license:", "version:", "date-released:"):
+                  if key not in cff:
+                      errors.append(f"CITATION.cff missing {key}")
+
+          # 5. Markdown structure & relative link integrity
+          for rel in ("README.md", "README.en.md", "docs/pricing-comparison.md", "docs/troubleshooting-errors.md"):
+              if not os.path.exists(rel):
+                  errors.append(f"missing {rel}")
+                  continue
+              txt = open(rel, encoding="utf-8").read()
+              ids = re.findall(r'<a id="([^"]+)"></a>', txt)
+              if len(ids) != len(set(ids)):
+                  errors.append(f"{rel} has duplicate <a id> anchors")
+              in_fence = False
+              for line in txt.splitlines():
+                  s = line.strip()
+                  if s.startswith("```"):
+                      if not in_fence and s == "```":
+                          errors.append(f"{rel} has bare code fence without language tag")
+                      in_fence = not in_fence
+                  if not in_fence:
+                      for m in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", line):
+                          tgt = m.group(1)
+                          if tgt.startswith("#"):
+                              if tgt[1:] not in ids:
+                                  errors.append(f"{rel} broken internal anchor {tgt}")
+                          elif tgt.startswith("./") or tgt.startswith("../"):
+                              rp = os.path.normpath(os.path.join(os.path.dirname(rel), tgt.split("#")[0]))
+                              if not os.path.exists(rp):
+                                  errors.append(f"{rel} broken relative link {tgt}")
+
+          if os.path.exists("README.en.md"):
+              en = open("README.en.md", encoding="utf-8").read()
+              core = en.split('<a id="repo-map"></a>')[0]
+              wc = len(re.findall(r"\b\S+\b", core))
+              if not (800 <= wc <= 1500):
+                  errors.append(f"README.en.md core digest {wc} words outside 800-1500")
+
+          if errors:
+              print("SEO/GEO validation errors:")
+              for e in errors:
+                  print(" -", e)
+              sys.exit(1)
+          print("All SEO/GEO validation checks passed.")
+          PY
