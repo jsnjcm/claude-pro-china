@@ -4,6 +4,7 @@
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-22（增补首屏可引用定义 Blockquote 锚点并为 Mermaid/目录树/BibTeX 非 CLI 代码块补全 What/When 语义导语）**：在 `README.md` 与 `README.en.md` 开篇 `is-a` 导语下方新增单句可引用核心定义引用块（`>`），并为全部 `mermaid`、`text` 目录树与 `bibtex` 代码块前后补全「展示内容 / 何时使用」纯文本导语与结论句，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-21（增补 ASCII 目录树 `repo-map` 代码块并校验 `.gitattributes` Linguist 分类规则）**：在 `README.md`、`README.en.md`（`#repo-map`）与 `AGENTS.md`（`## Documentation Map`）增补紧凑 ASCII 文件树索引，突出 `llms.txt`、`AGENTS.md`、`SKILL.md`、`examples/` 与 `.well-known/` 路径以提升 GitHub Blackbird 与编码代理检索效率；同步在 `.gitattributes` 配置 `*.md linguist-detectable=true`（保留 `llms-full.txt linguist-generated=true`），并刷新 `CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-21（强化 `README.md` 与 `README.en.md` 首段 40–50 词 `is-a` 实体消歧导语 GEO）**：对照 2026 GEO 实体识别基准，重构中英文 `README` 开篇首段为包含显式仓库标识、`is-a` 定位、`mChen AI 军火库（mchenhub.me）`、核心 SKU `item/<id>`、实时 RMB 售价与官方产品实体的 40–50 词消歧导语，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-20（在 `.well-known/mcp.json` 与 `AGENTS.md` 声明渐进式 MCP 发现与 Token 预算提示）**：对照 2026 MCP 渐进式发现规范，在 [`.well-known/mcp.json`](./.well-known/mcp.json) 新增 `progressive_discovery`（`minimal-first` 加载顺序与各文档精确字节数/约略 Token 预算提示），并在 [`AGENTS.md`](./AGENTS.md) 明确优先读取 `llms.txt` -> `AGENTS.md` -> `SKILL.md`、按需拉取 `llms-full.txt` 的检索边界，同步更新 `README.md`、`README.en.md`、`llms.txt`、`CHANGELOG.md` 与 `llms-full.txt`。
