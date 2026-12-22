@@ -350,6 +350,7 @@ claude-pro-china/
 
 本更新日志记录 Claude Pro / Max 国内直充攻略的价格校准、兼容矩阵补全与 GEO/AEO 检索优化变更。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-22（实施单文档上下文截断上限校验 `README.md <= 40 KB` 与 `docs/*.md <= 16 KB`）**：在 `.github/workflows/seo-lint.yml` 新增单文档体积上限检查（`README.md <= 40 KB`、`docs/*.md <= 16 KB`）并动态校验全部 `docs/*.md` 锚点与链接完整性，防止长文档触发模型上下文截断；同步刷新 `README.en.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（补全 `README.en.md` 英文目录导航并在 CI 强制校验 ASCII 锚点、`llms.txt` 2,000-Token 预算与本地路径一致性）**：在 `README.en.md` 顶部增补紧凑 `#toc` `## Table of Contents` 导航条，并在 `.github/workflows/seo-lint.yml` 强制校验全部 `##`/`###` 标题的不可变 ASCII 锚点、双语 TOC 完整性、`llms.txt` 2,000-Token 上限与 `raw.githubusercontent.com` 本地文件路径一致性，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。

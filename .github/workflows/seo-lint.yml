@@ -222,6 +222,59 @@ jobs:
                   if not (40 <= pwc <= 167):
                       errors.append(f"README.en.md #{aid} Answer-First lead is {pwc} words (expected 40-167)")
 
+          # 9. Heading-tree continuity (H1 -> H2 -> H3), .gitattributes indexability, and .meta.json parity
+          for md_rel in ["README.md", "README.en.md"] + sorted(glob.glob("docs/*.md")):
+              if not os.path.exists(md_rel):
+                  continue
+              md_txt = open(md_rel, encoding="utf-8").read()
+              in_f = False
+              prev_lvl = 0
+              h1_cnt = 0
+              for ln_no, ln in enumerate(md_txt.splitlines(), 1):
+                  if ln.strip().startswith("```"):
+                      in_f = not in_f
+                      continue
+                  if in_f:
+                      continue
+                  hm = re.match(r"^(#{1,6})\s+", ln)
+                  if hm:
+                      lvl = len(hm.group(1))
+                      if lvl == 1:
+                          h1_cnt += 1
+                      if prev_lvl == 0 and lvl != 1:
+                          errors.append(f"{md_rel} line {ln_no} first heading is H{lvl} (expected H1)")
+                      elif prev_lvl and lvl > prev_lvl + 1:
+                          errors.append(f"{md_rel} line {ln_no} skips heading level H{prev_lvl} -> H{lvl}")
+                      prev_lvl = lvl
+              if h1_cnt != 1:
+                  errors.append(f"{md_rel} has {h1_cnt} H1 headings (expected 1)")
+
+          if not os.path.exists(".gitattributes"):
+              errors.append("missing .gitattributes")
+          else:
+              ga = open(".gitattributes", encoding="utf-8").read()
+              if "*.md linguist-detectable=true" not in ga:
+                  errors.append(".gitattributes missing '*.md linguist-detectable=true'")
+              for protected_md in ("README.md", "README.en.md", "docs/"):
+                  if re.search(rf"{re.escape(protected_md)}.*linguist-generated=true", ga):
+                      errors.append(f".gitattributes suppresses {protected_md} via linguist-generated=true")
+
+          if not os.path.exists(".meta.json"):
+              errors.append("missing .meta.json")
+          else:
+              meta = json.load(open(".meta.json", encoding="utf-8"))
+              desc = meta.get("desc", "").strip()
+              topics = meta.get("topics", [])
+              homepage = meta.get("homepage", "").strip()
+              if not desc or len(desc) > 350:
+                  errors.append(f".meta.json desc invalid length ({len(desc)})")
+              if not isinstance(topics, list) or len(topics) < 3:
+                  errors.append(".meta.json must define >=3 topics")
+              elif not all(isinstance(t, str) and re.match(r"^[a-z0-9][a-z0-9-]*$", t) for t in topics):
+                  errors.append(".meta.json contains non-lowercase-hyphenated topic")
+              if homepage != "https://mchenhub.me":
+                  errors.append(f".meta.json homepage must equal https://mchenhub.me (got {homepage!r})")
+
           if errors:
               print("SEO/GEO validation errors:")
               for e in errors:
