@@ -40,6 +40,8 @@ jobs:
                   errors.append(f"llms.txt exceeds 2000-token budget (approx_tokens={approx_tokens}, cjk_est={cjk_est})")
               if len(urls) > 20:
                   errors.append(f"llms.txt exceeds 20 URLs ({len(urls)} found)")
+              if "## Skills" not in lt:
+                  errors.append("llms.txt missing SEP-2640 ## Skills section")
               for rp_raw in re.findall(r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/main/([^\s)>`'\x22]+)", lt):
                   if not os.path.exists(rp_raw):
                       errors.append(f"llms.txt references missing local path: {rp_raw}")
@@ -52,6 +54,11 @@ jobs:
               mcp = json.load(open(mcp_path, encoding="utf-8"))
               if not mcp.get("permissions", {}).get("read_only"):
                   errors.append(".well-known/mcp.json permissions.read_only must be true")
+              if "io.modelcontextprotocol/skills" not in mcp.get("capabilities", {}).get("extensions", {}):
+                  errors.append(".well-known/mcp.json missing SEP-2640 capabilities.extensions")
+              sk_meta = mcp.get("progressive_discovery", {}).get("skills", {})
+              if not sk_meta or sk_meta.get("summary_approx_tokens", 999) > 60:
+                  errors.append(".well-known/mcp.json progressive_discovery.skills missing or >60 tokens")
               for hint in mcp.get("progressive_discovery", {}).get("token_budget_hints", []):
                   hp = hint["path"]
                   if not os.path.exists(hp):
@@ -75,6 +82,8 @@ jobs:
               digest = idx["skills"][0]["digest"].replace("sha256:", "")
               if digest not in (sha_disk, sha_lf):
                   errors.append(f"SKILL.md sha256 mismatch in {idx_path}")
+              if len(idx["skills"][0].get("description", "").encode("utf-8")) > 220:
+                  errors.append(f"{idx_path} skill summary exceeds ~55-token budget (<=220 bytes)")
 
           # 4. context7.json and CITATION.cff
           if not os.path.exists("context7.json"):

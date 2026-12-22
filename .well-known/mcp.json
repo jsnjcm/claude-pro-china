@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://claude-pro-china/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5762,
-        "approx_tokens": 1441
+        "bytes": 5852,
+        "approx_tokens": 1463
       },
       {
         "path": "AGENTS.md",
@@ -72,15 +79,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 34754,
-        "approx_tokens": 8689
+        "bytes": 34725,
+        "approx_tokens": 8682
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 40147,
-        "approx_tokens": 10037
+        "bytes": 40163,
+        "approx_tokens": 10041
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://claude-pro-china/SKILL.md",
+      "summary": "Claude Pro Top-Up (¥136.00) & MAX 5x/20x iOS CDK (¥786.00) via mchenhub.me. Load SKILL.md for Claude Code quotas, US/EU IP & refund rules.",
+      "summary_approx_tokens": 35
+    }
   }
 }
