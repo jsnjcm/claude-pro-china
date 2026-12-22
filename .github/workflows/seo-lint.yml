@@ -107,6 +107,33 @@ jobs:
                               rp = os.path.normpath(os.path.join(os.path.dirname(rel), tgt.split("#")[0]))
                               if not os.path.exists(rp):
                                   errors.append(f"{rel} broken relative link {tgt}")
+              for aid in ids:
+                  if not re.match(r"^[a-z0-9-]+$", aid):
+                      errors.append(f"{rel} non-ASCII/invalid <a id> slug: {aid}")
+              lines = txt.splitlines()
+              in_fence = False
+              h2_ids = []
+              for idx_l, ln in enumerate(lines):
+                  s = ln.strip()
+                  if s.startswith("```"):
+                      in_fence = not in_fence
+                      continue
+                  if not in_fence and (ln.startswith("## ") or ln.startswith("### ")):
+                      prev = lines[idx_l - 1].strip() if idx_l > 0 else ""
+                      m_prev = re.match(r'^<a id="([a-z0-9-]+)"></a>$', prev)
+                      if not m_prev:
+                          errors.append(f"{rel} line {idx_l + 1} missing ASCII <a id> anchor before heading: {ln}")
+                      elif ln.startswith("## "):
+                          h2_ids.append(m_prev.group(1))
+              if rel in ("README.md", "README.en.md"):
+                  toc_m = re.search(r'<a id="toc"></a>\r?\n## [^\r\n]+\r?\n(.*?)(?=\r?\n<a id=")', txt, re.S)
+                  if not toc_m:
+                      errors.append(f"{rel} missing <a id=\"toc\"></a> Table of Contents section")
+                  else:
+                      toc_targets = set(re.findall(r"\(#([a-z0-9-]+)\)", toc_m.group(1)))
+                      for hid in h2_ids:
+                          if hid != "toc" and hid not in toc_targets:
+                              errors.append(f"{rel} TOC missing link to #{hid}")
 
           if os.path.exists("README.en.md"):
               en = open("README.en.md", encoding="utf-8").read()

@@ -33,6 +33,11 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 > **Runnable Diagnostic Scripts**: [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) (macOS / Linux) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) (Windows PowerShell)
 
+<a id="toc"></a>
+## Table of Contents
+
+[TL;DR](#tldr) ｜ [Verified RMB Pricing](#pricing) ｜ [Comparison](#comparison) ｜ [Compatibility](#compatibility) ｜ [How to Order](#howto) ｜ [FAQ](#faq) ｜ [Related Guides](#related) ｜ [Repository Map](#repo-map) ｜ [Official Sources](#sources) ｜ [How to Cite](#cite)
+
 <a id="pricing"></a>
 ## How Much Do Claude Pro & Max Cost in China? Verified RMB Pricing
 
