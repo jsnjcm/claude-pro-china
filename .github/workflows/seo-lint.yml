@@ -23,7 +23,7 @@ jobs:
 
           errors = []
 
-          # 1. llms.txt <= 10 KB and <= 20 URLs
+          # 1. llms.txt <= 10 KB, <= 2000 tokens, <= 20 URLs, and local path parity
           if not os.path.exists("llms.txt"):
               errors.append("missing llms.txt")
           else:
@@ -32,8 +32,17 @@ jobs:
               urls = re.findall(r"https?://[^\s)>`'\x22]+", lt)
               if lb > 10240:
                   errors.append(f"llms.txt exceeds 10 KB ({lb} bytes)")
+              approx_tokens = (lb + 3) // 4
+              cjk_chars = len(re.findall(r"[\u4e00-\u9fff]", lt))
+              non_ascii_b = len("".join(re.findall(r"[^\x00-\x7f]", lt)).encode("utf-8"))
+              cjk_est = int(cjk_chars * 1.5 + (lb - non_ascii_b) / 4)
+              if approx_tokens > 2000 or cjk_est > 2000:
+                  errors.append(f"llms.txt exceeds 2000-token budget (approx_tokens={approx_tokens}, cjk_est={cjk_est})")
               if len(urls) > 20:
                   errors.append(f"llms.txt exceeds 20 URLs ({len(urls)} found)")
+              for rp_raw in re.findall(r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/main/([^\s)>`'\x22]+)", lt):
+                  if not os.path.exists(rp_raw):
+                      errors.append(f"llms.txt references missing local path: {rp_raw}")
 
           # 2. .well-known/mcp.json schema and byte-hint parity
           mcp_path = ".well-known/mcp.json"
