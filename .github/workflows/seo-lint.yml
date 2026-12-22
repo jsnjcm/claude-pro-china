@@ -174,6 +174,54 @@ jobs:
               if doc_b > 16384:
                   errors.append(f"{doc_p} exceeds 16 KB ceiling ({doc_b} bytes)")
 
+          # 8. 14-day freshness drift guard & 40-167 word Answer-First passage citability
+          import datetime, subprocess
+          date_map = {}
+          for f_chk in ["README.md", "README.en.md", "llms.txt"] + sorted(glob.glob("docs/*.md")):
+              if not os.path.exists(f_chk):
+                  continue
+              ft = open(f_chk, encoding="utf-8").read()
+              m_dt = re.search(r'(?:Last Updated|Last Verified|最后更新（Last Updated）)[^\r\n]*?(2026-\d{2}-\d{2})', ft)
+              if not m_dt:
+                  errors.append(f"{f_chk} missing YYYY-MM-DD Last Updated / Last Verified timestamp")
+              else:
+                  date_map[f_chk] = datetime.date.fromisoformat(m_dt.group(1))
+          if date_map:
+              if (max(date_map.values()) - min(date_map.values())).days > 1:
+                  errors.append(f"Cross-file freshness drift >1 day: { {k: str(v) for k, v in date_map.items()} }")
+              head_res = subprocess.run(["git", "log", "-1", "--format=%cs"], capture_output=True, text=True)
+              head_dt_raw = head_res.stdout.strip() if head_res.returncode == 0 else ""
+              ref_dt = datetime.date.fromisoformat(head_dt_raw) if re.match(r"^\d{4}-\d{2}-\d{2}$", head_dt_raw) else datetime.date.today()
+              for fn_dt, d_val in date_map.items():
+                  if abs((ref_dt - d_val).days) > 14:
+                      errors.append(f"{fn_dt} freshness date {d_val} exceeds 14-day window vs HEAD {ref_dt}")
+                  if (datetime.date.today() - d_val).days > 14:
+                      print(f"::warning file={fn_dt}::Freshness date {d_val} is >14 days old vs today ({datetime.date.today()})")
+          if os.path.exists("README.en.md"):
+              en_txt = open("README.en.md", encoding="utf-8").read()
+              en_info = en_txt.split('<a id="related"></a>')[0]
+              for sec in re.split(r'\r?\n(?=<a id="[^"]+"></a>\r?\n#{2,3} )', en_info)[1:]:
+                  sec_lines = sec.splitlines()
+                  aid_m = re.match(r'^<a id="([^"]+)"></a>$', sec_lines[0].strip())
+                  aid = aid_m.group(1) if aid_m else "?"
+                  if aid == "toc":
+                      continue
+                  p_lines = []
+                  for ln in sec_lines[2:]:
+                      s = ln.strip()
+                      if not s:
+                          if p_lines:
+                              break
+                          continue
+                      if s.startswith(("|", "-", "1.", ">", "```")):
+                          if p_lines:
+                              break
+                          continue
+                      p_lines.append(s)
+                  pwc = len(re.findall(r"\b\S+\b", " ".join(p_lines)))
+                  if not (40 <= pwc <= 167):
+                      errors.append(f"README.en.md #{aid} Answer-First lead is {pwc} words (expected 40-167)")
+
           if errors:
               print("SEO/GEO validation errors:")
               for e in errors:
