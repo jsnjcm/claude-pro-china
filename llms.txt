@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-23): Claude Pro 官方直充月卡 (¥136.00), Claude MAX 5x / 20x iOS 渠道官方订阅 (¥786.00 CDK 自动充值)
 - Policy: Official recharge and iOS subscription channels; full refund if activation fails.
-- Last Updated: 2026-12-23T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-23T05:30:00Z
+- Last Updated: 2026-12-23T19:45:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-23T11:45:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
