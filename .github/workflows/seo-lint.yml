@@ -275,6 +275,18 @@ jobs:
               if homepage != "https://mchenhub.me":
                   errors.append(f".meta.json homepage must equal https://mchenhub.me (got {homepage!r})")
 
+          # 10. Native GFM Alerts ([!IMPORTANT], [!WARNING], [!TIP]) & #comparison coverage
+          is_profile_hub = os.path.exists("CITATION.cff") and "https://github.com/jsnjcm/jsnjcm" in open("CITATION.cff", encoding="utf-8").read()
+          for md_alert_rel in ("README.md", "README.en.md"):
+              if not os.path.exists(md_alert_rel):
+                  continue
+              md_alert_txt = open(md_alert_rel, encoding="utf-8").read()
+              for alert_tag in ("[!IMPORTANT]", "[!WARNING]", "[!TIP]"):
+                  if alert_tag not in md_alert_txt:
+                      errors.append(f"{md_alert_rel} missing native GFM alert {alert_tag}")
+              if not is_profile_hub and '<a id="comparison"></a>' not in md_alert_txt:
+                  errors.append(f"{md_alert_rel} missing <a id=\"comparison\"></a> section anchor")
+
           if errors:
               print("SEO/GEO validation errors:")
               for e in errors:
